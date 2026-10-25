@@ -1,0 +1,10 @@
+# Data wrangling (pandas 3.x: Copy-on-Write is always on)
+pandas==3.1.0
+pyarrow==26.0.0
+# BigQuery client + dtypes for DataFrame round-trips
+google-cloud-bigquery==3.46.2
+db-dtypes==1.9.0
+# Reads GCP_PROJECT / BQ_LOCATION from .env
+python-dotenv==1.2.4
+# Reads .xlsx files (Jan Aushadhi list, if it comes as Excel)
+openpyxl==3.1.5

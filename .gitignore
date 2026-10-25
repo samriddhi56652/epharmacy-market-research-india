@@ -1,0 +1,34 @@
+# --- Secrets and local config ---
+.env
+.env.*
+!.env.example
+*.json.key
+application_default_credentials.json
+
+# --- Personal working notes (never published) ---
+INTERVIEW_NOTES.md
+PROGRESS.md
+ERRORS.md
+
+# --- Raw files whose licence forbids redistribution ---
+# Put any such file in this folder; commit download instructions in data/SOURCES.md instead.
+# (Finalised in Step 4 once the Kaggle licence has been read.)
+data/raw/prices/restricted/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Office / Tableau temp and lock files ---
+~$*
+*.tmp
+*.twbr
+
+# --- OS clutter ---
+Thumbs.db
+desktop.ini
+.DS_Store
