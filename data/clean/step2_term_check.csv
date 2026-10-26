@@ -1,0 +1,26 @@
+query_id,term,weeks,first_week,last_week,pct_zero,pct_lt1,median,max,decision
+F1,truemeds + true meds + trumeds,262,2021-10-24,2026-10-25,0.0,0.0,11.0,16.0,keep
+F1,pharmeasy + pharm easy,262,2021-10-24,2026-10-25,0.0,0.0,19.0,68.0,keep
+F1,1mg + tata1mg,262,2021-10-24,2026-10-25,0.0,0.0,81.5,100.0,keep
+F1,netmeds,262,2021-10-24,2026-10-25,0.0,0.0,23.0,49.0,keep
+F1,apollo pharmacy + apollo 24 7,262,2021-10-24,2026-10-25,0.0,0.0,58.0,76.0,keep
+F2,online pharmacy,262,2021-10-24,2026-10-25,0.0,0.0,12.0,32.0,keep
+F2,medicine delivery,262,2021-10-24,2026-10-25,0.0,0.0,19.0,28.0,keep
+F2,generic medicine,262,2021-10-24,2026-10-25,0.0,0.0,12.0,36.0,keep
+F2,jan aushadhi,262,2021-10-24,2026-10-25,0.0,0.0,30.0,100.0,keep
+F2,online medicine,262,2021-10-24,2026-10-25,0.0,0.0,31.0,61.0,keep
+F3,dengue,262,2021-10-24,2026-10-25,0.0,0.0,12.0,90.0,keep
+F3,malaria,262,2021-10-24,2026-10-25,0.0,0.0,10.0,21.0,keep
+F3,cough,262,2021-10-24,2026-10-25,0.0,0.0,49.5,100.0,keep
+F3,loose motion,262,2021-10-24,2026-10-25,0.0,0.0,12.0,18.0,keep
+F4,medicine discount,262,2021-10-24,2026-10-25,0.0,0.0,39.5,100.0,keep
+F4,medicine substitute,262,2021-10-24,2026-10-25,0.0,0.0,43.0,64.0,keep
+F5,truemeds + true meds + trumeds,262,2021-10-24,2026-10-25,0.0,0.0,67.0,100.0,keep
+F6,truemeds + true meds + trumeds,262,2021-10-24,2026-10-25,0.0,1.1,3.5,5.0,flag: low precision
+F6,flipkart health,262,2021-10-24,2026-10-25,0.0,2.3,2.0,4.0,flag: low precision
+F6,medplus,262,2021-10-24,2026-10-25,0.0,0.0,11.0,100.0,keep
+F6,zeelab,262,2021-10-24,2026-10-25,0.0,2.7,1.0,6.0,flag: low precision
+F6,platinum rx + platinumrx,262,2021-10-24,2026-10-25,55.0,13.4,0.0,2.0,drop
+F7,truemeds + true meds + trumeds,262,2021-10-24,2026-10-25,0.0,0.0,57.0,85.0,keep
+F7,flipkart health,262,2021-10-24,2026-10-25,0.0,0.0,31.5,68.0,keep
+F7,zeelab,262,2021-10-24,2026-10-25,0.0,0.0,23.5,100.0,keep
