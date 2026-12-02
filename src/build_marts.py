@@ -7,6 +7,7 @@ Tableau Public reads (it cannot connect to BigQuery directly).
 Usage: python src/build_marts.py
 """
 import os
+from decimal import Decimal
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -30,6 +31,12 @@ def main() -> None:
     for table in sorted(client.list_tables(f"{project}.pharma_marts"), key=lambda t: t.table_id):
         df = client.query(f"SELECT * FROM `{project}.pharma_marts.{table.table_id}`").to_dataframe(
             create_bqstorage_client=False)
+        # NUMERIC columns arrive as Decimal ("79.880000000"); write them as plain numbers ("79.88")
+        for col in df.columns:
+            if df[col].map(lambda v: isinstance(v, Decimal)).any():
+                df[col] = df[col].astype(float)
+        # BigQuery returns rows in no fixed order; sort so the CSVs only change when the numbers do
+        df = df.sort_values(list(df.columns), na_position="last", kind="stable").reset_index(drop=True)
         df.to_csv(MARTS_DIR / f"{table.table_id}.csv", index=False)
         print(f"export  {table.table_id}.csv  {len(df):>4} rows")
 

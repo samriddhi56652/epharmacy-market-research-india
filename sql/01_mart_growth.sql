@@ -8,8 +8,9 @@ WITH yearly AS (
   SELECT d.query_id, d.label, d.term_group,
          EXTRACT(YEAR FROM t.week) AS year,
          COUNT(*) AS weeks,
-         ROUND(AVG(t.value), 2) AS avg_interest,
-         ROUND(AVG(IF(t.week BETWEEN '2021-12-19' AND '2022-02-27', NULL, t.value)), 2) AS avg_ex_omicron
+         -- NUMERIC = exact decimal maths, so a value like 79.875 always rounds the same way
+         ROUND(AVG(CAST(t.value AS NUMERIC)), 2) AS avg_interest,
+         ROUND(AVG(IF(t.week BETWEEN '2021-12-19' AND '2022-02-27', NULL, CAST(t.value AS NUMERIC))), 2) AS avg_ex_omicron
   FROM `{project}.pharma_clean.trends_timeline` t
   JOIN `{project}.pharma_marts.dim_term` d USING (query_id, term)
   WHERE d.in_use AND NOT t.is_partial

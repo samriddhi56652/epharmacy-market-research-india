@@ -1,21 +1,21 @@
 query_id,label,term_group,last52_start,last52_end,avg_last52,avg_prev52,change_pct
-F1,Truemeds,brand,2025-10-26,2026-10-18,11.98,12.58,-4.7
-F1,Tata 1mg,brand,2025-10-26,2026-10-18,78.31,82.29,-4.8
-F1,PharmEasy,brand,2025-10-26,2026-10-18,15.75,16.38,-3.9
 F1,Apollo 24|7,brand,2025-10-26,2026-10-18,55.96,58.42,-4.2
 F1,Netmeds,brand,2025-10-26,2026-10-18,11.83,14.19,-16.7
+F1,PharmEasy,brand,2025-10-26,2026-10-18,15.75,16.38,-3.9
+F1,Tata 1mg,brand,2025-10-26,2026-10-18,78.31,82.29,-4.8
+F1,Truemeds,brand,2025-10-26,2026-10-18,11.98,12.58,-4.7
+F2,generic medicine,demand,2025-10-26,2026-10-18,11.27,12.1,-6.8
+F2,jan aushadhi,demand,2025-10-26,2026-10-18,51.06,35.19,45.1
+F2,medicine delivery,demand,2025-10-26,2026-10-18,20.98,21.33,-1.6
+F2,online medicine,demand,2025-10-26,2026-10-18,32.5,28.9,12.4
+F2,online pharmacy,demand,2025-10-26,2026-10-18,13.65,11.25,21.4
+F3,cough,illness,2025-10-26,2026-10-18,46.42,46.79,-0.8
+F3,dengue,illness,2025-10-26,2026-10-18,10.87,12.65,-14.1
+F3,loose motion,illness,2025-10-26,2026-10-18,12.12,12.27,-1.3
+F3,malaria,illness,2025-10-26,2026-10-18,7.83,8.96,-12.7
+F4,medicine discount,intent,2025-10-26,2026-10-18,56.12,36.29,54.6
+F4,medicine substitute,intent,2025-10-26,2026-10-18,43.98,42.52,3.4
 F5,Truemeds,brand_solo,2025-10-26,2026-10-18,73.37,76.9,-4.6
 F7,Flipkart Health+,challenger,2025-10-26,2026-10-18,19.56,15.69,24.6
 F7,Truemeds,challenger,2025-10-26,2026-10-18,62.52,65.48,-4.5
 F7,Zeelab,challenger,2025-10-26,2026-10-18,73.83,35.1,110.4
-F2,medicine delivery,demand,2025-10-26,2026-10-18,20.98,21.33,-1.6
-F2,generic medicine,demand,2025-10-26,2026-10-18,11.27,12.1,-6.8
-F2,jan aushadhi,demand,2025-10-26,2026-10-18,51.06,35.19,45.1
-F2,online pharmacy,demand,2025-10-26,2026-10-18,13.65,11.25,21.4
-F2,online medicine,demand,2025-10-26,2026-10-18,32.5,28.9,12.4
-F3,cough,illness,2025-10-26,2026-10-18,46.42,46.79,-0.8
-F3,loose motion,illness,2025-10-26,2026-10-18,12.12,12.27,-1.3
-F3,malaria,illness,2025-10-26,2026-10-18,7.83,8.96,-12.7
-F3,dengue,illness,2025-10-26,2026-10-18,10.87,12.65,-14.1
-F4,medicine substitute,intent,2025-10-26,2026-10-18,43.98,42.52,3.4
-F4,medicine discount,intent,2025-10-26,2026-10-18,56.12,36.29,54.6

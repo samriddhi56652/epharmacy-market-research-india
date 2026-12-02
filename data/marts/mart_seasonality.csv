@@ -1,133 +1,133 @@
 query_id,label,term_group,month,index_2022_2025,index_2023_2025,month_name,month_rank
-F3,cough,illness,7,80.2,73.3,Jul,9
+F2,generic medicine,demand,1,99.7,96.8,Jan,7
+F2,generic medicine,demand,2,102.6,99.2,Feb,5
+F2,generic medicine,demand,3,98.0,95.6,Mar,8
+F2,generic medicine,demand,4,90.0,89.4,Apr,11
+F2,generic medicine,demand,5,90.2,89.1,May,12
+F2,generic medicine,demand,6,92.9,93.2,Jun,10
+F2,generic medicine,demand,7,102.1,104.5,Jul,3
+F2,generic medicine,demand,8,122.8,126.8,Aug,1
+F2,generic medicine,demand,9,113.1,114.5,Sep,2
+F2,generic medicine,demand,10,97.5,99.9,Oct,4
+F2,generic medicine,demand,11,98.0,97.5,Nov,6
+F2,generic medicine,demand,12,93.1,93.5,Dec,9
+F2,jan aushadhi,demand,1,90.3,89.3,Jan,11
+F2,jan aushadhi,demand,2,93.1,91.1,Feb,10
+F2,jan aushadhi,demand,3,116.8,115.4,Mar,1
+F2,jan aushadhi,demand,4,97.3,95.8,Apr,8
+F2,jan aushadhi,demand,5,90.6,89.0,May,12
+F2,jan aushadhi,demand,6,97.8,99.0,Jun,7
+F2,jan aushadhi,demand,7,102.0,103.5,Jul,5
+F2,jan aushadhi,demand,8,106.4,107.2,Aug,3
+F2,jan aushadhi,demand,9,101.1,101.3,Sep,6
+F2,jan aushadhi,demand,10,94.0,94.8,Oct,9
+F2,jan aushadhi,demand,11,104.7,109.4,Nov,2
+F2,jan aushadhi,demand,12,105.9,104.3,Dec,4
+F2,medicine delivery,demand,1,108.9,101.1,Jan,7
+F2,medicine delivery,demand,2,94.9,98.7,Feb,8
+F2,medicine delivery,demand,3,94.8,97.6,Mar,9
+F2,medicine delivery,demand,4,91.5,92.8,Apr,11
+F2,medicine delivery,demand,5,88.7,87.8,May,12
+F2,medicine delivery,demand,6,95.6,93.0,Jun,10
+F2,medicine delivery,demand,7,105.5,103.0,Jul,5
+F2,medicine delivery,demand,8,109.7,109.1,Aug,1
+F2,medicine delivery,demand,9,102.4,102.2,Sep,6
+F2,medicine delivery,demand,10,101.6,103.9,Oct,3
+F2,medicine delivery,demand,11,100.8,103.3,Nov,4
+F2,medicine delivery,demand,12,105.5,107.7,Dec,2
+F2,online medicine,demand,1,103.8,96.4,Jan,10
+F2,online medicine,demand,2,98.1,97.6,Feb,7
+F2,online medicine,demand,3,97.2,96.8,Mar,9
+F2,online medicine,demand,4,92.3,91.5,Apr,11
+F2,online medicine,demand,5,93.1,91.4,May,12
+F2,online medicine,demand,6,99.6,97.4,Jun,8
+F2,online medicine,demand,7,102.3,102.3,Jul,4
+F2,online medicine,demand,8,107.4,108.1,Aug,3
+F2,online medicine,demand,9,100.5,101.5,Sep,5
+F2,online medicine,demand,10,96.9,99.2,Oct,6
+F2,online medicine,demand,11,104.1,109.7,Nov,1
+F2,online medicine,demand,12,104.6,108.3,Dec,2
+F2,online pharmacy,demand,1,105.3,99.6,Jan,6
+F2,online pharmacy,demand,2,98.4,96.6,Feb,8
+F2,online pharmacy,demand,3,97.9,97.7,Mar,7
+F2,online pharmacy,demand,4,90.1,89.0,Apr,12
+F2,online pharmacy,demand,5,93.1,93.1,May,10
+F2,online pharmacy,demand,6,105.3,105.3,Jun,3
+F2,online pharmacy,demand,7,104.9,104.3,Jul,4
+F2,online pharmacy,demand,8,101.0,101.2,Aug,5
+F2,online pharmacy,demand,9,95.0,93.2,Sep,9
+F2,online pharmacy,demand,10,89.8,89.7,Oct,11
+F2,online pharmacy,demand,11,109.2,115.2,Nov,1
+F2,online pharmacy,demand,12,110.0,115.0,Dec,2
 F3,cough,illness,1,140.3,131.8,Jan,2
-F3,cough,illness,10,120.6,122.2,Oct,5
+F3,cough,illness,2,116.9,132.5,Feb,1
 F3,cough,illness,3,91.6,100.3,Mar,7
-F3,cough,illness,9,106.9,108.2,Sep,6
+F3,cough,illness,4,68.8,70.0,Apr,10
 F3,cough,illness,5,55.9,53.8,May,12
 F3,cough,illness,6,60.1,54.8,Jun,11
+F3,cough,illness,7,80.2,73.3,Jul,9
 F3,cough,illness,8,102.0,99.2,Aug,8
-F3,cough,illness,4,68.8,70.0,Apr,10
-F3,cough,illness,2,116.9,132.5,Feb,1
-F3,cough,illness,12,134.3,131.0,Dec,3
+F3,cough,illness,9,106.9,108.2,Sep,6
+F3,cough,illness,10,120.6,122.2,Oct,5
 F3,cough,illness,11,122.2,122.9,Nov,4
+F3,cough,illness,12,134.3,131.0,Dec,3
+F3,dengue,illness,1,53.3,53.8,Jan,8
+F3,dengue,illness,2,45.5,48.5,Feb,9
 F3,dengue,illness,3,41.0,43.1,Mar,11
 F3,dengue,illness,4,37.8,39.9,Apr,12
 F3,dengue,illness,5,44.7,47.7,May,10
-F3,dengue,illness,2,45.5,48.5,Feb,9
-F3,dengue,illness,12,60.5,56.5,Dec,7
-F3,dengue,illness,10,222.1,197.6,Oct,2
-F3,dengue,illness,11,142.5,122.1,Nov,5
-F3,dengue,illness,7,115.9,128.4,Jul,4
 F3,dengue,illness,6,67.1,73.1,Jun,6
-F3,dengue,illness,1,53.3,53.8,Jan,8
+F3,dengue,illness,7,115.9,128.4,Jul,4
 F3,dengue,illness,8,166.1,181.3,Aug,3
 F3,dengue,illness,9,203.6,207.9,Sep,1
-F2,generic medicine,demand,9,113.1,114.5,Sep,2
-F2,generic medicine,demand,5,90.2,89.1,May,12
-F2,generic medicine,demand,10,97.5,99.9,Oct,4
-F2,generic medicine,demand,8,122.8,126.8,Aug,1
-F2,generic medicine,demand,2,102.6,99.2,Feb,5
-F2,generic medicine,demand,3,98.0,95.6,Mar,8
-F2,generic medicine,demand,11,98.0,97.5,Nov,6
-F2,generic medicine,demand,4,90.0,89.4,Apr,11
-F2,generic medicine,demand,7,102.1,104.5,Jul,3
-F2,generic medicine,demand,6,92.9,93.2,Jun,10
-F2,generic medicine,demand,1,99.7,96.8,Jan,7
-F2,generic medicine,demand,12,93.1,93.5,Dec,9
-F2,jan aushadhi,demand,7,102.0,103.5,Jul,5
-F2,jan aushadhi,demand,1,90.3,89.3,Jan,11
-F2,jan aushadhi,demand,3,116.8,115.4,Mar,1
-F2,jan aushadhi,demand,8,106.4,107.2,Aug,3
-F2,jan aushadhi,demand,9,101.1,101.3,Sep,6
-F2,jan aushadhi,demand,4,97.3,95.8,Apr,8
-F2,jan aushadhi,demand,12,105.9,104.3,Dec,4
-F2,jan aushadhi,demand,10,94.0,94.8,Oct,9
-F2,jan aushadhi,demand,2,93.1,91.1,Feb,10
-F2,jan aushadhi,demand,11,104.7,109.4,Nov,2
-F2,jan aushadhi,demand,6,97.8,99.0,Jun,7
-F2,jan aushadhi,demand,5,90.6,89.0,May,12
-F3,loose motion,illness,10,80.1,79.6,Oct,12
-F3,loose motion,illness,8,97.8,97.2,Aug,7
-F3,loose motion,illness,2,99.0,103.5,Feb,6
-F3,loose motion,illness,5,118.9,116.3,May,2
-F3,loose motion,illness,4,122.7,118.9,Apr,1
-F3,loose motion,illness,9,85.3,86.6,Sep,10
-F3,loose motion,illness,6,115.5,116.0,Jun,3
-F3,loose motion,illness,12,88.1,86.9,Dec,9
-F3,loose motion,illness,11,82.1,81.6,Nov,11
-F3,loose motion,illness,7,109.5,110.2,Jul,4
-F3,loose motion,illness,3,108.8,109.2,Mar,5
+F3,dengue,illness,10,222.1,197.6,Oct,2
+F3,dengue,illness,11,142.5,122.1,Nov,5
+F3,dengue,illness,12,60.5,56.5,Dec,7
 F3,loose motion,illness,1,92.1,94.1,Jan,8
-F3,malaria,illness,9,116.7,118.9,Sep,2
-F3,malaria,illness,6,91.1,91.8,Jun,9
+F3,loose motion,illness,2,99.0,103.5,Feb,6
+F3,loose motion,illness,3,108.8,109.2,Mar,5
+F3,loose motion,illness,4,122.7,118.9,Apr,1
+F3,loose motion,illness,5,118.9,116.3,May,2
+F3,loose motion,illness,6,115.5,116.0,Jun,3
+F3,loose motion,illness,7,109.5,110.2,Jul,4
+F3,loose motion,illness,8,97.8,97.2,Aug,7
+F3,loose motion,illness,9,85.3,86.6,Sep,10
+F3,loose motion,illness,10,80.1,79.6,Oct,12
+F3,loose motion,illness,11,82.1,81.6,Nov,11
+F3,loose motion,illness,12,88.1,86.9,Dec,9
 F3,malaria,illness,1,93.4,92.8,Jan,8
-F3,malaria,illness,7,111.3,112.7,Jul,3
-F3,malaria,illness,5,79.8,78.7,May,12
-F3,malaria,illness,12,84.9,85.6,Dec,11
+F3,malaria,illness,2,102.0,99.3,Feb,6
+F3,malaria,illness,3,93.2,91.0,Mar,10
 F3,malaria,illness,4,106.4,104.4,Apr,5
+F3,malaria,illness,5,79.8,78.7,May,12
+F3,malaria,illness,6,91.1,91.8,Jun,9
+F3,malaria,illness,7,111.3,112.7,Jul,3
+F3,malaria,illness,8,120.2,123.5,Aug,1
+F3,malaria,illness,9,116.7,118.9,Sep,2
 F3,malaria,illness,10,105.0,105.5,Oct,4
 F3,malaria,illness,11,96.2,95.8,Nov,7
-F3,malaria,illness,2,102.0,99.3,Feb,6
-F3,malaria,illness,8,120.2,123.5,Aug,1
-F3,malaria,illness,3,93.2,91.0,Mar,10
-F2,medicine delivery,demand,1,108.9,101.1,Jan,7
-F2,medicine delivery,demand,8,109.7,109.1,Aug,1
-F2,medicine delivery,demand,4,91.5,92.8,Apr,11
-F2,medicine delivery,demand,6,95.6,93.0,Jun,10
-F2,medicine delivery,demand,5,88.7,87.8,May,12
-F2,medicine delivery,demand,9,102.4,102.2,Sep,6
-F2,medicine delivery,demand,2,94.9,98.7,Feb,8
-F2,medicine delivery,demand,3,94.8,97.6,Mar,9
-F2,medicine delivery,demand,7,105.5,103.0,Jul,5
-F2,medicine delivery,demand,11,100.8,103.3,Nov,4
-F2,medicine delivery,demand,12,105.5,107.7,Dec,2
-F2,medicine delivery,demand,10,101.6,103.9,Oct,3
-F4,medicine discount,intent,8,107.1,106.6,Aug,3
-F4,medicine discount,intent,3,91.3,89.0,Mar,11
-F4,medicine discount,intent,11,121.0,132.6,Nov,1
+F3,malaria,illness,12,84.9,85.6,Dec,11
 F4,medicine discount,intent,1,97.8,98.9,Jan,5
-F4,medicine discount,intent,12,114.2,122.2,Dec,2
-F4,medicine discount,intent,9,101.2,99.8,Sep,4
-F4,medicine discount,intent,7,95.8,93.1,Jul,8
 F4,medicine discount,intent,2,98.3,98.1,Feb,6
+F4,medicine discount,intent,3,91.3,89.0,Mar,11
 F4,medicine discount,intent,4,97.4,94.4,Apr,7
-F4,medicine discount,intent,6,92.5,84.8,Jun,12
 F4,medicine discount,intent,5,90.9,90.6,May,9
+F4,medicine discount,intent,6,92.5,84.8,Jun,12
+F4,medicine discount,intent,7,95.8,93.1,Jul,8
+F4,medicine discount,intent,8,107.1,106.6,Aug,3
+F4,medicine discount,intent,9,101.2,99.8,Sep,4
 F4,medicine discount,intent,10,92.7,89.9,Oct,10
-F4,medicine substitute,intent,10,96.2,98.4,Oct,9
-F4,medicine substitute,intent,9,103.4,103.8,Sep,3
+F4,medicine discount,intent,11,121.0,132.6,Nov,1
+F4,medicine discount,intent,12,114.2,122.2,Dec,2
+F4,medicine substitute,intent,1,101.9,98.7,Jan,7
+F4,medicine substitute,intent,2,104.3,100.2,Feb,6
+F4,medicine substitute,intent,3,96.2,100.7,Mar,5
+F4,medicine substitute,intent,4,97.6,97.9,Apr,10
+F4,medicine substitute,intent,5,97.3,94.1,May,11
 F4,medicine substitute,intent,6,98.4,98.7,Jun,7
 F4,medicine substitute,intent,7,104.1,106.8,Jul,1
-F4,medicine substitute,intent,2,104.3,100.2,Feb,6
-F4,medicine substitute,intent,4,97.6,97.9,Apr,10
-F4,medicine substitute,intent,12,93.2,92.6,Dec,12
-F4,medicine substitute,intent,5,97.3,94.1,May,11
-F4,medicine substitute,intent,11,101.4,101.9,Nov,4
 F4,medicine substitute,intent,8,106.0,106.1,Aug,2
-F4,medicine substitute,intent,3,96.2,100.7,Mar,5
-F4,medicine substitute,intent,1,101.9,98.7,Jan,7
-F2,online medicine,demand,1,103.8,96.4,Jan,10
-F2,online medicine,demand,8,107.4,108.1,Aug,3
-F2,online medicine,demand,5,93.1,91.4,May,12
-F2,online medicine,demand,4,92.3,91.5,Apr,11
-F2,online medicine,demand,9,100.5,101.5,Sep,5
-F2,online medicine,demand,7,102.3,102.3,Jul,4
-F2,online medicine,demand,3,97.2,96.8,Mar,9
-F2,online medicine,demand,11,104.1,109.7,Nov,1
-F2,online medicine,demand,6,99.6,97.4,Jun,8
-F2,online medicine,demand,12,104.6,108.3,Dec,2
-F2,online medicine,demand,10,96.9,99.2,Oct,6
-F2,online medicine,demand,2,98.1,97.6,Feb,7
-F2,online pharmacy,demand,11,109.2,115.2,Nov,1
-F2,online pharmacy,demand,4,90.1,89.0,Apr,12
-F2,online pharmacy,demand,5,93.1,93.1,May,10
-F2,online pharmacy,demand,8,101.0,101.2,Aug,5
-F2,online pharmacy,demand,1,105.3,99.6,Jan,6
-F2,online pharmacy,demand,2,98.4,96.6,Feb,8
-F2,online pharmacy,demand,7,104.9,104.3,Jul,4
-F2,online pharmacy,demand,12,110.0,115.0,Dec,2
-F2,online pharmacy,demand,9,95.0,93.2,Sep,9
-F2,online pharmacy,demand,3,97.9,97.7,Mar,7
-F2,online pharmacy,demand,6,105.3,105.3,Jun,3
-F2,online pharmacy,demand,10,89.8,89.7,Oct,11
+F4,medicine substitute,intent,9,103.4,103.8,Sep,3
+F4,medicine substitute,intent,10,96.2,98.4,Oct,9
+F4,medicine substitute,intent,11,101.4,101.9,Nov,4
+F4,medicine substitute,intent,12,93.2,92.6,Dec,12

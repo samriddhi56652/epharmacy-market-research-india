@@ -1,0 +1,5 @@
+item_order,condition,salt_key,tablets_per_month,n_brands,generic_per_unit,branded_median_per_unit,branded_min_per_unit,generic_month_rs,branded_month_rs,cheapest_brand_month_rs,saving_month_rs,saving_pct
+1,Diabetes,metformin 500mg,60,154,0.68,1.65,0.42,41.0,99.0,25.0,58.0,58.6
+2,Blood pressure,telmisartan 40mg,30,936,1.24,6.5,0.65,37.0,195.0,20.0,158.0,81.0
+3,Cholesterol,atorvastatin 10mg,30,676,0.91,5.7,0.6,27.0,171.0,18.0,144.0,84.2
+99,Total basket,all three,120,,,,,105.0,465.0,63.0,360.0,77.4

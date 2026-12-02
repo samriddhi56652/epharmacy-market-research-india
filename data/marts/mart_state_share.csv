@@ -1,36 +1,36 @@
 state,truemeds_pct,pharmeasy_pct,tata1mg_pct,netmeds_pct,apollo_pct,leader,truemeds_rank
-Tripura,12.0,17.0,34.0,24.0,13.0,Tata 1mg,1
-Jammu and Kashmir,11.0,10.0,45.0,27.0,7.0,Tata 1mg,2
-Mizoram,11.0,12.0,45.0,19.0,13.0,Tata 1mg,2
-Assam,9.0,16.0,41.0,24.0,10.0,Tata 1mg,4
-Nagaland,9.0,17.0,36.0,29.0,9.0,Tata 1mg,4
-Bihar,9.0,16.0,45.0,22.0,8.0,Tata 1mg,4
-Meghalaya,8.0,15.0,44.0,22.0,11.0,Tata 1mg,7
-Dadra and Nagar Haveli,8.0,17.0,44.0,22.0,9.0,Tata 1mg,7
-Manipur,8.0,12.0,51.0,20.0,9.0,Tata 1mg,7
-Jharkhand,7.0,13.0,44.0,22.0,14.0,Tata 1mg,10
-Sikkim,7.0,14.0,47.0,20.0,12.0,Tata 1mg,10
-Himachal Pradesh,7.0,12.0,49.0,20.0,12.0,Tata 1mg,10
-Arunachal Pradesh,6.0,13.0,42.0,29.0,10.0,Tata 1mg,13
-Odisha,6.0,12.0,39.0,18.0,25.0,Tata 1mg,13
-Maharashtra,6.0,20.0,47.0,13.0,14.0,Tata 1mg,13
-Daman and Diu,6.0,18.0,43.0,17.0,16.0,Tata 1mg,13
-Uttar Pradesh,5.0,12.0,48.0,14.0,21.0,Tata 1mg,17
-Rajasthan,5.0,13.0,46.0,14.0,22.0,Tata 1mg,17
-Madhya Pradesh,5.0,15.0,50.0,19.0,11.0,Tata 1mg,17
-Uttarakhand,5.0,9.0,48.0,17.0,21.0,Tata 1mg,17
-Chhattisgarh,4.0,10.0,49.0,17.0,20.0,Tata 1mg,21
 Andaman and Nicobar Islands,4.0,12.0,23.0,19.0,42.0,Apollo 24|7,21
-West Bengal,4.0,14.0,39.0,12.0,31.0,Tata 1mg,21
-Punjab,4.0,10.0,47.0,16.0,23.0,Tata 1mg,21
+Andhra Pradesh,2.0,8.0,31.0,10.0,49.0,Apollo 24|7,30
+Arunachal Pradesh,6.0,13.0,42.0,29.0,10.0,Tata 1mg,13
+Assam,9.0,16.0,41.0,24.0,10.0,Tata 1mg,4
+Bihar,9.0,16.0,45.0,22.0,8.0,Tata 1mg,4
 Chandigarh,4.0,10.0,47.0,14.0,25.0,Tata 1mg,21
+Chhattisgarh,4.0,10.0,49.0,17.0,20.0,Tata 1mg,21
+Dadra and Nagar Haveli,8.0,17.0,44.0,22.0,9.0,Tata 1mg,7
+Daman and Diu,6.0,18.0,43.0,17.0,16.0,Tata 1mg,13
+Delhi,3.0,11.0,48.0,10.0,28.0,Tata 1mg,26
+Goa,3.0,10.0,33.0,12.0,42.0,Apollo 24|7,26
 Gujarat,3.0,15.0,41.0,11.0,30.0,Tata 1mg,26
 Haryana,3.0,10.0,52.0,9.0,26.0,Tata 1mg,26
-Goa,3.0,10.0,33.0,12.0,42.0,Apollo 24|7,26
-Delhi,3.0,11.0,48.0,10.0,28.0,Tata 1mg,26
-Puducherry,2.0,6.0,36.0,9.0,47.0,Apollo 24|7,30
-Kerala,2.0,8.0,56.0,14.0,20.0,Tata 1mg,30
+Himachal Pradesh,7.0,12.0,49.0,20.0,12.0,Tata 1mg,10
+Jammu and Kashmir,11.0,10.0,45.0,27.0,7.0,Tata 1mg,2
+Jharkhand,7.0,13.0,44.0,22.0,14.0,Tata 1mg,10
 Karnataka,2.0,12.0,39.0,9.0,38.0,Tata 1mg,30
-Telangana,2.0,9.0,34.0,7.0,48.0,Apollo 24|7,30
-Andhra Pradesh,2.0,8.0,31.0,10.0,49.0,Apollo 24|7,30
+Kerala,2.0,8.0,56.0,14.0,20.0,Tata 1mg,30
+Madhya Pradesh,5.0,15.0,50.0,19.0,11.0,Tata 1mg,17
+Maharashtra,6.0,20.0,47.0,13.0,14.0,Tata 1mg,13
+Manipur,8.0,12.0,51.0,20.0,9.0,Tata 1mg,7
+Meghalaya,8.0,15.0,44.0,22.0,11.0,Tata 1mg,7
+Mizoram,11.0,12.0,45.0,19.0,13.0,Tata 1mg,2
+Nagaland,9.0,17.0,36.0,29.0,9.0,Tata 1mg,4
+Odisha,6.0,12.0,39.0,18.0,25.0,Tata 1mg,13
+Puducherry,2.0,6.0,36.0,9.0,47.0,Apollo 24|7,30
+Punjab,4.0,10.0,47.0,16.0,23.0,Tata 1mg,21
+Rajasthan,5.0,13.0,46.0,14.0,22.0,Tata 1mg,17
+Sikkim,7.0,14.0,47.0,20.0,12.0,Tata 1mg,10
 Tamil Nadu,1.0,6.0,31.0,10.0,52.0,Apollo 24|7,35
+Telangana,2.0,9.0,34.0,7.0,48.0,Apollo 24|7,30
+Tripura,12.0,17.0,34.0,24.0,13.0,Tata 1mg,1
+Uttar Pradesh,5.0,12.0,48.0,14.0,21.0,Tata 1mg,17
+Uttarakhand,5.0,9.0,48.0,17.0,21.0,Tata 1mg,17
+West Bengal,4.0,14.0,39.0,12.0,31.0,Tata 1mg,21

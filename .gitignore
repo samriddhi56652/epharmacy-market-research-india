@@ -32,3 +32,6 @@ venv/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Step 4: 20 MB derived file, rebuilt from data/raw/prices by src/load_prices.py
+data/clean/prices_branded.csv

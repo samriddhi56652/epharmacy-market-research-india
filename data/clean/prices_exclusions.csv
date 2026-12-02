@@ -1,0 +1,13 @@
+source,reason,rows
+jan_aushadhi,3+ salts (Kaggle lists at most 2),70
+jan_aushadhi,MRP 0 or missing (price under process),353
+jan_aushadhi,could not read salts and strengths,68
+jan_aushadhi,not a tablet or capsule,865
+jan_aushadhi,pack size not a count of tablets,4
+kaggle,3D/Trio brand: 3rd salt hidden by Kaggle's 2-salt limit,250
+kaggle,SP brand: 3rd salt (serratiopeptidase) hidden by Kaggle's 2-salt limit,1093
+kaggle,could not read salts and strengths,3008
+kaggle,discontinued,7905
+kaggle,name shows more salts than the composition (Kaggle keeps only 2),5948
+kaggle,not a tablet or capsule,77826
+kaggle,price 0 or missing,4

@@ -1,7 +1,7 @@
 -- Q1 · Last 52 complete weeks vs the 52 weeks before them, per term.
 CREATE OR REPLACE TABLE `{project}.pharma_marts.mart_trailing_growth` AS
 WITH ranked AS (
-  SELECT d.query_id, d.label, d.term_group, t.week, t.value,
+  SELECT d.query_id, d.label, d.term_group, t.week, CAST(t.value AS NUMERIC) AS value,
          ROW_NUMBER() OVER (PARTITION BY t.query_id, t.term ORDER BY t.week DESC) AS weeks_back
   FROM `{project}.pharma_clean.trends_timeline` t
   JOIN `{project}.pharma_marts.dim_term` d USING (query_id, term)

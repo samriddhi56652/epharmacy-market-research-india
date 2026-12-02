@@ -1,26 +1,26 @@
 query_id,term,label,term_group,in_use
-F2,generic medicine,generic medicine,demand,True
-F3,cough,cough,illness,True
-F7,zeelab,Zeelab,challenger,True
-F3,dengue,dengue,illness,True
-F7,flipkart health,Flipkart Health+,challenger,True
-F6,platinum rx + platinumrx,PlatinumRx,challenger,False
-F6,zeelab,Zeelab,challenger,False
-F1,apollo pharmacy + apollo 24 7,Apollo 24|7,brand,True
-F4,medicine discount,medicine discount,intent,True
-F6,flipkart health,Flipkart Health+,challenger,False
-F3,malaria,malaria,illness,True
-F1,netmeds,Netmeds,brand,True
-F1,truemeds + true meds + trumeds,Truemeds,brand,True
-F6,truemeds + true meds + trumeds,Truemeds,challenger,False
-F5,truemeds + true meds + trumeds,Truemeds,brand_solo,True
-F2,online medicine,online medicine,demand,True
-F6,medplus,MedPlus,challenger,False
 F1,1mg + tata1mg,Tata 1mg,brand,True
-F2,medicine delivery,medicine delivery,demand,True
-F7,truemeds + true meds + trumeds,Truemeds,challenger,True
-F2,online pharmacy,online pharmacy,demand,True
-F3,loose motion,loose motion,illness,True
-F2,jan aushadhi,jan aushadhi,demand,True
-F4,medicine substitute,medicine substitute,intent,True
+F1,apollo pharmacy + apollo 24 7,Apollo 24|7,brand,True
+F1,netmeds,Netmeds,brand,True
 F1,pharmeasy + pharm easy,PharmEasy,brand,True
+F1,truemeds + true meds + trumeds,Truemeds,brand,True
+F2,generic medicine,generic medicine,demand,True
+F2,jan aushadhi,jan aushadhi,demand,True
+F2,medicine delivery,medicine delivery,demand,True
+F2,online medicine,online medicine,demand,True
+F2,online pharmacy,online pharmacy,demand,True
+F3,cough,cough,illness,True
+F3,dengue,dengue,illness,True
+F3,loose motion,loose motion,illness,True
+F3,malaria,malaria,illness,True
+F4,medicine discount,medicine discount,intent,True
+F4,medicine substitute,medicine substitute,intent,True
+F5,truemeds + true meds + trumeds,Truemeds,brand_solo,True
+F6,flipkart health,Flipkart Health+,challenger,False
+F6,medplus,MedPlus,challenger,False
+F6,platinum rx + platinumrx,PlatinumRx,challenger,False
+F6,truemeds + true meds + trumeds,Truemeds,challenger,False
+F6,zeelab,Zeelab,challenger,False
+F7,flipkart health,Flipkart Health+,challenger,True
+F7,truemeds + true meds + trumeds,Truemeds,challenger,True
+F7,zeelab,Zeelab,challenger,True

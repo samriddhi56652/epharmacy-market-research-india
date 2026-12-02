@@ -1,0 +1,37 @@
+therapy_area,products_compared,brand_prices_compared,median_savings_pct,median_savings_vs_cheapest_pct,pct_cheaper_than_cheapest,products_dearer_than_median_brand,savings_rank
+All areas incl. 2-salt combos (less reliable),931,109710,68.4,12.4,57.7,8,
+All therapy areas,683,68395,67.2,10.9,56.5,7,
+Altitude Sickness,1,23,52.2,-148.3,0.0,0,30
+Analgesic/Antipyretic/Anti-Inflammatory,32,4025,68.2,-5.9,46.9,0,16
+Anthelmintic,5,494,64.6,-50.2,40.0,0,19
+Anti-Alcoholism,3,38,35.3,13.4,66.7,0,33
+Anti-Diabetic,37,3499,73.9,-4.6,48.6,0,9
+Anti-Emetic,4,555,81.7,-9.3,50.0,0,2
+Anti-Fungal,14,6527,69.8,-87.5,21.4,0,14
+Anti-Histaminic,12,2946,73.5,9.2,66.7,0,11
+Anti-Malarial,7,264,44.2,5.5,57.1,0,32
+Anti-Migraine,1,5,81.5,73.0,100.0,0,3
+Anti-Retroviral,2,25,81.2,77.0,100.0,0,4
+Anti-Thyroid,10,305,53.8,29.6,70.0,0,28
+Anti-Viral,8,185,60.5,31.7,87.5,0,24
+Antibiotics,56,17494,57.6,-74.3,26.8,2,27
+Anticoagulant,7,152,58.1,33.0,85.7,0,26
+Cardiovascular System (CVS),120,9014,72.9,15.9,66.7,0,12
+Central Nervous System (CNS),165,9695,62.8,-4.2,44.2,3,21
+Coagulants,1,100,52.2,-475.4,0.0,0,30
+Covid-19,1,14,93.8,89.3,100.0,0,1
+Derma Care,5,212,62.1,37.4,80.0,0,22
+Diuretic,10,314,61.9,34.8,80.0,0,23
+Gastrointestinal (GIT),37,5874,58.4,20.7,59.5,1,25
+Gynaecology,14,655,68.8,0.4,50.0,0,15
+Hepato-Protective,11,848,71.9,62.2,81.8,0,13
+Immunosuppressant,11,249,74.8,39.1,81.8,0,8
+Nephrology,1,60,80.7,54.5,100.0,0,5
+Oncology,42,911,76.2,44.9,92.9,0,7
+Ortho,14,1105,66.3,15.3,78.6,1,18
+Respiratory,11,705,73.9,20.3,63.6,0,9
+Steroids & Hormones,8,778,24.3,-35.4,25.0,0,34
+Supplement/Vitamin/Mineral,4,91,66.8,21.1,50.0,0,17
+Treatment of Gout,1,3,53.1,53.1,100.0,0,29
+Urology,26,1125,76.7,36.0,69.2,0,6
+Weight management,2,105,64.5,-31.4,0.0,0,20

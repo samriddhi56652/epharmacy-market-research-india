@@ -34,9 +34,9 @@ Changes from the test: Truemeds adds the misspelling `trumeds`; `1mg` becomes `1
 
 20 files planned. F6's four challenger terms weren't in the Step 1 test; their volume was checked in the Step 2 checkpoint (`data/clean/step2_term_check.csv`). Result: MedPlus spiked to 100 in the weeks of 2021-12-12 (83) and 2021-12-19 (100), which squashed every other F6 term (Truemeds median 3.5, Flipkart Health 2, Zeelab 1; PlatinumRx 55% zero weeks → dropped). F7 re-runs the small challengers without MedPlus, so Truemeds sets the scale and the others get readable values.
 
-## Price data (Step 4, not yet downloaded)
+## Price data (Step 4, `data/raw/prices/`, downloaded 2026-12-03)
 
 | Source | URL | Licence / terms | Notes |
 |---|---|---|---|
-| Jan Aushadhi (PMBJP) Product & MRP List | https://janaushadhi.gov.in/product-portfolio/product-mrp-list | Government public list | 2,439 products seen 2026-10-26; columns Drug Code, Generic Name, Unit Size, MRP, Group Name; zero-MRP rows "under process" |
-| Kaggle: A-Z Medicine Dataset of India (Shudhanshu Singh) | https://www.kaggle.com/datasets/shudhanshusingh/az-medicine-dataset-of-india | CC BY-SA 4.0 | Prices as of Nov 2022; collection method not stated |
+| Jan Aushadhi (PMBJP) Product & MRP List | https://janaushadhi.gov.in/product-portfolio/product-mrp-list | Government public list | Saved as `jan_aushadhi_mrp_list.csv` (site export "Product List_3_12_2026"): 2,453 products (2,439 seen 2026-10-26; the list grows); columns Sr No, Drug Code, Generic Name, Unit Size, MRP, Group Name; 353 zero-MRP rows ("under process") excluded |
+| Kaggle: A-Z Medicine Dataset of India (Shudhanshu Singh) | https://www.kaggle.com/datasets/shudhanshusingh/az-medicine-dataset-of-india | CC BY-SA 4.0 | Saved as `kaggle_az_medicines.csv` (unzipped `A_Z_medicines_dataset_of_India.csv`, 32 MB): 253,973 rows, 9 columns. Prices as of Nov 2022; collection method not stated. **Keeps at most 2 salts per product** (short_composition1/2), so 3-salt brands can look like 2-salt ones; see Step 4 rules. Derived price tables are shared under the same licence, with credit to the author. |
