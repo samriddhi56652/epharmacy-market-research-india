@@ -85,12 +85,30 @@ spot = pd.DataFrame({
     "generic_per_unit": sample["price_per_unit_generic"].round(2), "brand_per_unit": sample["price_per_unit_brand"].round(2),
     "same_medicine_Y_N": "", "notes": "",
 })
-spot.to_csv(CLEAN / "step4_spot_check.csv", index=False, encoding="utf-8-sig")
+# Never overwrite a reviewed file: once a person has filled in answers, keep it and check that
+# its 20 pairs are still the pairs the current data would draw.
+spot_path = CLEAN / "step4_spot_check.csv"
+reviewed = None
+if spot_path.exists():
+    reviewed = pd.read_csv(spot_path, dtype=str, encoding="utf-8-sig", keep_default_na=False)
+    if not reviewed["same_medicine_Y_N"].str.strip().ne("").any():
+        reviewed = None
+if reviewed is None:
+    spot.to_csv(spot_path, index=False, encoding="utf-8-sig")
+    spot_note = f"Spot-check sample written: {spot_path.name} ({len(spot)} pairs); fill in same_medicine_Y_N"
+else:
+    answers = reviewed["same_medicine_Y_N"].str.strip().str.upper()
+    same_pairs = (reviewed["jan_aushadhi_name"].tolist() == spot["jan_aushadhi_name"].tolist()
+                  and reviewed["brand_name"].tolist() == spot["brand_name"].tolist())
+    check("P7 manual spot-check: reviewed pairs are current and all confirmed",
+          same_pairs and answers.eq("Y").all(),
+          f"{int(answers.eq('Y').sum())} of {len(answers)} Y; pairs {'match' if same_pairs else 'DIFFER from'} current data")
+    spot_note = f"Reviewed spot-check kept, not overwritten: {spot_path.name}"
 
 pd.set_option("display.width", 220, "display.max_colwidth", 120)
 report = pd.DataFrame(results)
 print(report.to_string(index=False))
-print(f"\nSpot-check sample written: data/clean/step4_spot_check.csv ({len(spot)} pairs)")
+print(f"\n{spot_note}")
 failed = report[report["result"].eq("FAIL")]
 if not failed.empty:
     sys.exit(f"\nFAIL: {len(failed)} of {len(report)} checks failed")
