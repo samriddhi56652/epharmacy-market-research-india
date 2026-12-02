@@ -1,0 +1,57 @@
+query_id,period,label,weeks,interest,share_pct,rank_in_period
+F7,2023,Flipkart Health+,53,2750.0,47.0,1
+F7,2022,Flipkart Health+,52,1855.0,52.7,1
+F1,2026 YTD,Tata 1mg,42,3246.0,45.2,1
+F1,All weeks,Tata 1mg,261,21428.0,41.3,1
+F1,2025,Tata 1mg,52,4266.0,44.8,1
+F1,2022,Tata 1mg,52,4484.0,37.3,1
+F1,Last 52 weeks,Tata 1mg,52,4072.0,45.0,1
+F1,2024,Tata 1mg,52,4262.0,41.2,1
+F1,2023,Tata 1mg,53,4373.0,40.8,1
+F7,2025,Truemeds,52,3405.0,53.0,1
+F7,All weeks,Truemeds,261,12711.0,43.5,1
+F7,2024,Truemeds,52,3336.0,50.3,1
+F7,Last 52 weeks,Zeelab,52,3839.0,47.4,1
+F7,2026 YTD,Zeelab,42,3260.0,49.6,1
+F1,Last 52 weeks,Apollo 24|7,52,2910.0,32.2,2
+F1,2024,Apollo 24|7,52,3332.0,32.2,2
+F1,2023,Apollo 24|7,53,3161.0,29.5,2
+F1,2022,Apollo 24|7,52,2817.0,23.5,2
+F1,All weeks,Apollo 24|7,261,15082.0,29.1,2
+F1,2025,Apollo 24|7,52,3036.0,31.9,2
+F1,2026 YTD,Apollo 24|7,42,2299.0,32.0,2
+F7,2024,Flipkart Health+,52,1876.0,28.3,2
+F7,2023,Truemeds,53,2148.0,36.7,2
+F7,2022,Truemeds,52,1123.0,31.9,2
+F7,2026 YTD,Truemeds,42,2609.0,39.7,2
+F7,Last 52 weeks,Truemeds,52,3251.0,40.1,2
+F7,All weeks,Zeelab,261,8339.0,28.5,2
+F7,2025,Zeelab,52,2087.0,32.5,2
+F7,2026 YTD,Flipkart Health+,42,707.0,10.8,3
+F7,2025,Flipkart Health+,52,929.0,14.5,3
+F7,Last 52 weeks,Flipkart Health+,52,1017.0,12.5,3
+F7,All weeks,Flipkart Health+,261,8204.0,28.0,3
+F1,2023,Netmeds,53,1546.0,14.4,3
+F1,2024,Netmeds,52,1125.0,10.9,3
+F1,All weeks,PharmEasy,261,6565.0,12.7,3
+F1,2025,PharmEasy,52,867.0,9.1,3
+F1,2026 YTD,PharmEasy,42,643.0,9.0,3
+F1,Last 52 weeks,PharmEasy,52,819.0,9.1,3
+F1,2022,PharmEasy,52,2342.0,19.5,3
+F7,2023,Zeelab,53,953.0,16.3,3
+F7,2022,Zeelab,52,541.0,15.4,3
+F7,2024,Zeelab,52,1415.0,21.4,3
+F1,2022,Netmeds,52,2153.0,17.9,4
+F1,2025,Netmeds,52,698.0,7.3,4
+F1,All weeks,Netmeds,261,6324.0,12.2,4
+F1,2024,PharmEasy,52,994.0,9.6,4
+F1,2023,PharmEasy,53,1232.0,11.5,4
+F1,2026 YTD,Truemeds,42,500.0,7.0,4
+F1,Last 52 weeks,Truemeds,52,623.0,6.9,4
+F1,Last 52 weeks,Netmeds,52,615.0,6.8,5
+F1,2026 YTD,Netmeds,42,493.0,6.9,5
+F1,2025,Truemeds,52,653.0,6.9,5
+F1,2022,Truemeds,52,210.0,1.7,5
+F1,2023,Truemeds,53,416.0,3.9,5
+F1,2024,Truemeds,52,640.0,6.2,5
+F1,All weeks,Truemeds,261,2436.0,4.7,5

@@ -1,0 +1,321 @@
+source_file,source_term,list_type,rank,item,value,is_breakout,intent,mentions_competitor
+F5_truemeds_related.csv,Truemeds,rising,14,1 mg,50.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,25,1 mg,13.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,8,1mg,50.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,15,apollo,33.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,12,apollo,110.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,19,apollo pharmacy,27.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,11,apollo pharmacy,130.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,3,apollo pharmacy online,,True,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,1,flipkart health,,True,competitor,True
+F5_truemeds_related.csv,Truemeds,top,21,flipkart health,19.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,2,flipkart health plus,,True,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,4,flipkart pharmacy,,True,competitor,True
+F5_truemeds_related.csv,Truemeds,top,1,medicine,100.0,False,other,False
+F5_truemeds_related.csv,Truemeds,top,24,medicine app,13.0,False,convenience,False
+F5_truemeds_related.csv,Truemeds,top,23,medplus,13.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,2,netmeds,96.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,9,netmeds login,,True,support,True
+F5_truemeds_related.csv,Truemeds,top,13,online medicine,40.0,False,convenience,False
+F5_truemeds_related.csv,Truemeds,top,5,pharmacy,59.0,False,other,False
+F5_truemeds_related.csv,Truemeds,rising,7,pharmacy near me,,True,convenience,False
+F5_truemeds_related.csv,Truemeds,top,6,pharmeasy,54.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,6,platinum rx,,True,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,5,tata 1 mg,,True,competitor,True
+F5_truemeds_related.csv,Truemeds,rising,10,tata 1mg,350.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,20,tata 1mg,22.0,False,competitor,True
+F5_truemeds_related.csv,Truemeds,top,12,truemeds app,43.0,False,convenience,False
+F5_truemeds_related.csv,Truemeds,top,7,truemeds coupon,54.0,False,price,False
+F5_truemeds_related.csv,Truemeds,top,16,truemeds coupon code,29.0,False,price,False
+F5_truemeds_related.csv,Truemeds,top,11,truemeds customer care,43.0,False,support,False
+F5_truemeds_related.csv,Truemeds,top,17,truemeds customer care number,28.0,False,support,False
+F5_truemeds_related.csv,Truemeds,top,9,truemeds india,49.0,False,other,False
+F5_truemeds_related.csv,Truemeds,rising,13,truemeds login,100.0,False,support,False
+F5_truemeds_related.csv,Truemeds,top,18,truemeds login,27.0,False,support,False
+F5_truemeds_related.csv,Truemeds,top,3,truemeds medicine,93.0,False,other,False
+F5_truemeds_related.csv,Truemeds,top,4,truemeds online,80.0,False,convenience,False
+F5_truemeds_related.csv,Truemeds,top,14,truemeds online medicine,37.0,False,convenience,False
+F5_truemeds_related.csv,Truemeds,top,10,truemeds pharmacy,48.0,False,other,False
+F5_truemeds_related.csv,Truemeds,top,22,truemeds review,15.0,False,trust & understanding,False
+F5_truemeds_related.csv,Truemeds,rising,8,zeelab,,True,competitor,True
+F2_related_generic_medicine.csv,generic medicine,rising,12,branded medicine,110.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,15,branded medicine,46.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,rising,11,dava india,200.0,False,competitor,True
+F2_related_generic_medicine.csv,generic medicine,rising,17,difference between generic and branded medicine,50.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,rising,18,difference between generic medicine and branded medicine,50.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,rising,13,ethical medicine,80.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,21,ethical medicine,20.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,rising,9,generic aadhaar,250.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,rising,10,generic aadhaar medicine,250.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,6,generic meaning,63.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,19,generic meaning in medicine,32.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,24,generic medicine and branded medicine difference,19.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,rising,15,generic medicine and branded medicine difference,70.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,18,generic medicine company,33.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,rising,16,generic medicine company,60.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,16,generic medicine in hindi,45.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,8,generic medicine in india,55.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,3,generic medicine india,79.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,rising,8,generic medicine information for project,300.0,False,off-topic,False
+F2_related_generic_medicine.csv,generic medicine,rising,4,generic medicine kya hoti hai,450.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,14,generic medicine list,51.0,False,product range,False
+F2_related_generic_medicine.csv,generic medicine,top,7,generic medicine meaning,62.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,top,4,generic medicine name,77.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,1,generic medicine near me,100.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,10,generic medicine online,54.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,17,generic medicine shop,43.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,rising,14,generic medicine shop near me,80.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,25,generic medicine shop near me,19.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,2,generic medicine store,88.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,9,generic medicine store near me,55.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,20,generic medicines,26.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,5,generic name,66.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,13,generic store near me,52.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,top,22,jan aushadhi,20.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,rising,2,jan aushadhi and other generic medicine initiatives in india,,True,other,False
+F2_related_generic_medicine.csv,generic medicine,top,23,jan aushadhi medicine,20.0,False,other,False
+F2_related_generic_medicine.csv,generic medicine,top,12,medicine online,53.0,False,convenience,False
+F2_related_generic_medicine.csv,generic medicine,rising,3,tata 1mg,1650.0,False,competitor,True
+F2_related_generic_medicine.csv,generic medicine,rising,1,truemeds,,True,other,False
+F2_related_generic_medicine.csv,generic medicine,top,11,what is generic medicine,53.0,False,trust & understanding,False
+F2_related_generic_medicine.csv,generic medicine,rising,5,zeelab,400.0,False,competitor,True
+F2_related_generic_medicine.csv,generic medicine,rising,6,zeelab pharmacy,350.0,False,competitor,True
+F2_related_generic_medicine.csv,generic medicine,rising,7,zerodol sp,300.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,16,bhartiya jan aushadhi,8.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,20,bhartiya jan aushadhi kendra,5.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,12,glutathione,2800.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,16,glutathione tablets,1850.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,2,jan aushadhi chyawanprash,,True,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,5,jan aushadhi face wash,,True,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,1,jan aushadhi kendra,100.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,25,jan aushadhi kendra list,3.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,3,jan aushadhi kendra near me,29.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,14,jan aushadhi list,9.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,9,jan aushadhi medicine,14.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,22,jan aushadhi medicine list,5.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,8,jan aushadhi medicine list 2022 pdf,4350.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,7,jan aushadhi medicine list 2023 pdf download,4450.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,20,jan aushadhi medicine list with price,950.0,False,price,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,15,jan aushadhi minoxidil,1900.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,2,jan aushadhi near me,38.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,17,jan aushadhi protein,8.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,22,jan aushadhi protein,900.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,19,jan aushadhi protein powder 1kg price,1200.0,False,price,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,15,jan aushadhi store,9.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,13,jan aushadhi sunscreen,2350.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,11,jan aushadhi whey protein powder,3100.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,18,jan aushadhi whey protein price,1400.0,False,price,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,23,jan aushadhi yojana,4.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,21,ketoconazole shampoo,900.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,14,minoxidil,2050.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,12,pm jan aushadhi,9.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,25,pm jan aushadhi kendra,90.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,19,pm jan aushadhi kendra,5.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,9,pmbi,3550.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,7,pradhan jan aushadhi kendra,20.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,5,pradhan mantri,26.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,8,pradhan mantri aushadhi kendra,20.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,4,pradhan mantri jan aushadhi,26.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,6,pradhan mantri jan aushadhi kendra,21.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,21,pradhan mantri jan aushadhi kendra near me,5.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,18,pradhan mantri jan aushadhi near me,6.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,11,pradhanmantri,11.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,10,pradhanmantri jan aushadhi,12.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,13,pradhanmantri jan aushadhi kendra,9.0,False,convenience,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,24,protein powder,450.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,10,salicylic acid,3300.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,1,salicylic acid face wash,,True,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,4,salicylic acid face wash jan aushadhi,,True,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,17,tata 1mg,1800.0,False,competitor,True
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,6,truemeds,4700.0,False,other,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,3,whey protein,,True,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,top,24,whey protein,4.0,False,product range,False
+F2_related_jan_aushadhi.csv,jan aushadhi,rising,23,zeelab,850.0,False,competitor,True
+F2_related_medicine_delivery.csv,medicine delivery,rising,11,10 min medicine delivery,2550.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,10,apollo,15.0,False,competitor,True
+F2_related_medicine_delivery.csv,medicine delivery,top,11,apollo medicine delivery,14.0,False,competitor,True
+F2_related_medicine_delivery.csv,medicine delivery,top,19,apollo pharmacy,10.0,False,competitor,True
+F2_related_medicine_delivery.csv,medicine delivery,rising,25,app for medicine delivery,80.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,23,app for medicine delivery,6.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,4,blinkit,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,14,farmako,1750.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,7,farmako medicine delivery,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,18,fast medicine delivery,10.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,23,fast medicine delivery,190.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,24,fastest medicine delivery,140.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,25,free delivery medicine,6.0,False,price,False
+F2_related_medicine_delivery.csv,medicine delivery,top,6,home delivery,41.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,3,home delivery medicine,44.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,3,instamart,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,16,instant medicine delivery app,950.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,21,instant medicine delivery delhi,400.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,19,instant medicine delivery hyderabad,550.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,22,medical near me,7.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,5,medicine app,42.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,4,medicine delivery app,42.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,20,medicine delivery delhi,8.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,1,medicine delivery in 10 minutes,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,12,medicine delivery in 15 minutes,2500.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,20,medicine delivery in 30 minutes,450.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,8,medicine delivery instant,33.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,18,medicine delivery instant,650.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,7,medicine delivery near me,37.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,14,medicine delivery same day,11.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,17,medicine home delivery near me,10.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,1,medicine online,100.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,2,medicine online delivery,98.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,13,medicine online delivery app,11.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,15,medicine online delivery near me,10.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,12,online medicine app,12.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,9,online medicine delivery app in 10 minutes,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,21,online medicine home delivery,7.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,24,online pharmacy,6.0,False,convenience,False
+F2_related_medicine_delivery.csv,medicine delivery,top,9,pharmacy,17.0,False,other,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,22,quick medicine delivery,300.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,17,quick medicine delivery app,700.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,8,rapidus,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,15,rapidus medicine,1500.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,top,16,same day delivery,10.0,False,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,6,swiggy instamart,,True,speed,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,5,tata 1 mg,,True,competitor,True
+F2_related_medicine_delivery.csv,medicine delivery,rising,10,tata 1mg,3550.0,False,competitor,True
+F2_related_medicine_delivery.csv,medicine delivery,rising,13,truemeds,1850.0,False,other,False
+F2_related_medicine_delivery.csv,medicine delivery,rising,2,zepto,,True,speed,False
+F4_related_medicine_discount.csv,medicine discount,top,6,best discount on medicine,15.0,False,price,False
+F4_related_medicine_discount.csv,medicine discount,rising,3,best discount on medicine,80.0,False,price,False
+F4_related_medicine_discount.csv,medicine discount,rising,2,best medicine app,170.0,False,trust & understanding,False
+F4_related_medicine_discount.csv,medicine discount,top,4,best medicine app,26.0,False,trust & understanding,False
+F4_related_medicine_discount.csv,medicine discount,top,1,discount on medicine,100.0,False,price,False
+F4_related_medicine_discount.csv,medicine discount,rising,4,medicine app,70.0,False,convenience,False
+F4_related_medicine_discount.csv,medicine discount,top,3,medicine app,51.0,False,convenience,False
+F4_related_medicine_discount.csv,medicine discount,top,7,medicine delivery,13.0,False,convenience,False
+F4_related_medicine_discount.csv,medicine discount,top,2,medicine online,61.0,False,convenience,False
+F4_related_medicine_discount.csv,medicine discount,top,8,online medicine app,13.0,False,convenience,False
+F4_related_medicine_discount.csv,medicine discount,top,5,pharmacy,18.0,False,other,False
+F4_related_medicine_discount.csv,medicine discount,rising,1,truemeds,1300.0,False,other,False
+F4_related_medicine_discount.csv,medicine discount,top,9,truemeds,5.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,11,1mg,10.0,False,competitor,True
+F4_related_medicine_substitute.csv,medicine substitute,top,10,1mg medicine,10.0,False,competitor,True
+F4_related_medicine_substitute.csv,medicine substitute,rising,5,allergy medicine,40.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,18,allergy medicine,6.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,2,alternative medicine,40.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,15,apollo,7.0,False,competitor,True
+F4_related_medicine_substitute.csv,medicine substitute,rising,4,apollo,50.0,False,competitor,True
+F4_related_medicine_substitute.csv,medicine substitute,top,16,bp medicine,7.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,14,diabetes medicine,8.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,17,fever medicine,7.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,1,generic medicine,100.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,4,homeopathic medicine,27.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,9,jan aushadhi,11.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,rising,2,jan aushadhi,100.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,6,medicine app,18.0,False,convenience,False
+F4_related_medicine_substitute.csv,medicine substitute,top,8,medicine delivery,12.0,False,convenience,False
+F4_related_medicine_substitute.csv,medicine substitute,top,12,medicine substitute finder,8.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,13,medicine substitute with price,8.0,False,price,False
+F4_related_medicine_substitute.csv,medicine substitute,top,20,metformin,6.0,False,product range,False
+F4_related_medicine_substitute.csv,medicine substitute,top,3,online medicine,32.0,False,convenience,False
+F4_related_medicine_substitute.csv,medicine substitute,rising,3,pharmacy,80.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,7,pharmacy,14.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,top,5,substitute meaning,25.0,False,trust & understanding,False
+F4_related_medicine_substitute.csv,medicine substitute,top,19,truemeds,6.0,False,other,False
+F4_related_medicine_substitute.csv,medicine substitute,rising,1,truemeds,850.0,False,other,False
+F2_related_online_medicine.csv,online medicine,top,18,apollo,16.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,23,apollo,70.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,20,apollo 24/7,450.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,top,19,apollo medicine online,16.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,25,apollo medicine online,70.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,24,apollo online,70.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,top,17,apollo online,17.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,top,21,ayurvedic medicine,16.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,top,20,ayurvedic medicine online,16.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,top,8,best online medicine,32.0,False,trust & understanding,False
+F2_related_online_medicine.csv,online medicine,rising,1,blinkit,,True,speed,False
+F2_related_online_medicine.csv,online medicine,rising,12,flipkart health,2700.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,3,flipkart health plus,,True,competitor,True
+F2_related_online_medicine.csv,online medicine,top,16,homeopathic,17.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,top,15,homeopathic medicine,17.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,top,24,homeopathy,16.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,top,25,homeopathy medicine,16.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,top,23,homeopathy medicine online,16.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,rising,6,how to order medicine online instantly,,True,speed,False
+F2_related_online_medicine.csv,online medicine,rising,17,instant medicine delivery,700.0,False,speed,False
+F2_related_online_medicine.csv,online medicine,rising,4,iomms rajasthan online medicine,,True,convenience,False
+F2_related_online_medicine.csv,online medicine,top,5,medicine app,41.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,6,medicine buy online,40.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,2,medicine delivery,89.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,7,medicine online india,36.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,22,online ayurvedic medicine,16.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,rising,22,online delivery medicine,90.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,1,online delivery medicine,100.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,14,online homeopathic medicine,17.0,False,product range,False
+F2_related_online_medicine.csv,online medicine,rising,18,online instant medicine delivery,650.0,False,speed,False
+F2_related_online_medicine.csv,online medicine,top,4,online medicine app,42.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,rising,5,online medicine delivery app in 10 minutes,,True,speed,False
+F2_related_online_medicine.csv,online medicine,top,10,online medicine near me,26.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,9,online tablet,30.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,3,order medicine online,74.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,rising,16,order medicine online instant delivery,700.0,False,speed,False
+F2_related_online_medicine.csv,online medicine,rising,21,phable medicine online,400.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,15,phablecare online medicine,850.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,top,12,pharmacy,21.0,False,other,False
+F2_related_online_medicine.csv,online medicine,top,11,pharmacy online,22.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,top,13,pharmacy online medicine,21.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,rising,14,pharmeasy.in online medicine,1100.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,9,platinumrx online medicine,4300.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,7,tata 1 mg,4500.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,8,tata 1mg,4300.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,13,tata1mg,1950.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,11,truemeds,3400.0,False,other,False
+F2_related_online_medicine.csv,online medicine,rising,10,truemeds online medicine,3600.0,False,convenience,False
+F2_related_online_medicine.csv,online medicine,rising,19,zeelab pharmacy,500.0,False,competitor,True
+F2_related_online_medicine.csv,online medicine,rising,2,zepto,,True,speed,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,25,1mg,50.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,21,1mg online,60.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,23,1mg online pharmacy,60.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,3,apollo,95.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,2,apollo online,98.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,17,apollo online medicine,17.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,22,apollo online medicine,60.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,22,apollo online order,12.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,16,apollo online order,90.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,4,apollo pharmacy,92.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,1,apollo pharmacy online,100.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,24,apollo pharmacy online delivery,11.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,top,25,apollo pharmacy online order,11.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,20,apollo pharmacy online order,70.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,8,assam pharmacy council,3100.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,4,b pharma online form 2023 last date,,True,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,18,best online pharmacy,17.0,False,trust & understanding,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,2,blinkit,,True,speed,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,1,chatgpt online,,True,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,6,d pharmacy admission 2022 in maharashtra last date,5000.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,5,d pharmacy online form date 2022,,True,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,3,d pharmacy online form last date 2022,,True,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,11,edit pdf online,1300.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,13,instant medicine delivery,550.0,False,speed,False
+F2_related_online_pharmacy.csv,online pharmacy,top,6,medicine,37.0,False,other,False
+F2_related_online_pharmacy.csv,online pharmacy,top,7,medicine online,37.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,18,online medicine delivery,80.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,14,online pdf editor,450.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,17,online pharmacy course,80.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,19,online pharmacy course,14.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,16,online pharmacy in india,20.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,12,online pharmacy near me,24.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,10,online pharmacy registration,28.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,23,pharmacy app,12.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,14,pharmacy council,22.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,19,pharmacy course,80.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,20,pharmacy course,14.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,11,pharmacy near me,24.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,13,pharmacy online delivery,24.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,8,pharmacy online india,35.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,5,pharmacy online medicine,37.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,15,pharmacy order online,21.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,24,pharmacy order online,50.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,top,9,pharmacy registration,28.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,top,21,pharmacy renewal online,13.0,False,off-topic,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,10,tata 1 mg,2150.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,7,tata 1mg,4800.0,False,competitor,True
+F2_related_online_pharmacy.csv,online pharmacy,rising,9,truemeds,2850.0,False,other,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,12,where's the closest pharmacy,600.0,False,convenience,False
+F2_related_online_pharmacy.csv,online pharmacy,rising,15,zeelab pharmacy,400.0,False,competitor,True

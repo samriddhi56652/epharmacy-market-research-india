@@ -1,0 +1,35 @@
+state,demand_index,demand_terms,online_pharmacy,medicine_delivery,generic_medicine,jan_aushadhi,online_medicine,truemeds_index,truemeds_share_f1,f1_leader,gap,quadrant,gap_rank
+Tamil Nadu,48.4,5,98.0,43.0,33.0,17.0,51.0,15.0,1.0,Apollo 24|7,33.4,"Low priority: low demand, low Truemeds",6
+Andhra Pradesh,46.8,5,72.0,38.0,68.0,17.0,39.0,20.0,2.0,Apollo 24|7,26.8,"Low priority: low demand, low Truemeds",8
+Gujarat,43.8,5,56.0,34.0,47.0,31.0,51.0,22.0,3.0,Tata 1mg,21.8,"Low priority: low demand, low Truemeds",9
+Chhattisgarh,38.2,5,39.0,29.0,58.0,29.0,36.0,29.0,4.0,Tata 1mg,9.2,"Low priority: low demand, low Truemeds",18
+Punjab,44.6,5,45.0,41.0,36.0,42.0,59.0,27.0,4.0,Tata 1mg,17.6,"Low priority: low demand, low Truemeds",13
+Rajasthan,35.8,5,35.0,27.0,32.0,41.0,44.0,34.0,5.0,Tata 1mg,1.8,"Low priority: low demand, low Truemeds",24
+Madhya Pradesh,36.4,5,43.0,26.0,42.0,38.0,33.0,32.0,5.0,Tata 1mg,4.4,"Low priority: low demand, low Truemeds",21
+Arunachal Pradesh,31.2,5,35.0,26.0,32.0,20.0,43.0,24.0,6.0,Tata 1mg,7.2,"Low priority: low demand, low Truemeds",20
+Himachal Pradesh,41.2,5,77.0,22.0,38.0,24.0,45.0,33.0,7.0,Tata 1mg,8.2,"Low priority: low demand, low Truemeds",19
+Manipur,39.4,5,44.0,24.0,51.0,39.0,39.0,30.0,8.0,Tata 1mg,9.4,"Low priority: low demand, low Truemeds",17
+Mizoram,25.0,5,41.0,15.0,21.0,9.0,39.0,33.0,11.0,Tata 1mg,-8.0,"Low priority: low demand, low Truemeds",28
+Jharkhand,46.4,5,35.0,38.0,61.0,42.0,56.0,59.0,7.0,Tata 1mg,-12.6,"Over-indexed: low demand, high Truemeds",31
+Dadra and Nagar Haveli,47.4,5,60.0,32.0,52.0,26.0,67.0,44.0,8.0,Tata 1mg,3.4,"Over-indexed: low demand, high Truemeds",22
+Meghalaya,32.0,5,39.0,31.0,28.0,11.0,51.0,36.0,8.0,Tata 1mg,-4.0,"Over-indexed: low demand, high Truemeds",26
+Assam,44.0,5,50.0,37.0,49.0,19.0,65.0,62.0,9.0,Tata 1mg,-18.0,"Over-indexed: low demand, high Truemeds",32
+Nagaland,30.6,5,34.0,24.0,36.0,11.0,48.0,38.0,9.0,Tata 1mg,-7.4,"Over-indexed: low demand, high Truemeds",27
+Tripura,47.2,5,36.0,39.0,82.0,15.0,64.0,100.0,12.0,Tata 1mg,-52.8,"Over-indexed: low demand, high Truemeds",34
+Delhi,81.6,5,69.0,100.0,63.0,76.0,100.0,48.0,3.0,Tata 1mg,33.6,"Stronghold: high demand, high Truemeds",5
+Goa,55.6,5,78.0,59.0,68.0,17.0,56.0,37.0,3.0,Apollo 24|7,18.6,"Stronghold: high demand, high Truemeds",12
+Haryana,58.8,5,57.0,71.0,52.0,43.0,71.0,37.0,3.0,Tata 1mg,21.8,"Stronghold: high demand, high Truemeds",9
+West Bengal,61.0,5,53.0,53.0,66.0,53.0,80.0,59.0,4.0,Tata 1mg,2.0,"Stronghold: high demand, high Truemeds",23
+Uttar Pradesh,55.2,5,48.0,39.0,51.0,81.0,57.0,45.0,5.0,Tata 1mg,10.2,"Stronghold: high demand, high Truemeds",16
+Daman and Diu,59.8,5,91.0,40.0,72.0,44.0,52.0,43.0,6.0,Tata 1mg,16.8,"Stronghold: high demand, high Truemeds",14
+Odisha,54.2,5,42.0,40.0,58.0,64.0,67.0,65.0,6.0,Tata 1mg,-10.8,"Stronghold: high demand, high Truemeds",29
+Maharashtra,61.4,5,77.0,55.0,89.0,19.0,67.0,61.0,6.0,Tata 1mg,0.4,"Stronghold: high demand, high Truemeds",25
+Sikkim,56.2,5,56.0,50.0,62.0,33.0,80.0,42.0,7.0,Tata 1mg,14.2,"Stronghold: high demand, high Truemeds",15
+Bihar,50.6,5,22.0,32.0,49.0,100.0,50.0,62.0,9.0,Tata 1mg,-11.4,"Stronghold: high demand, high Truemeds",30
+Jammu and Kashmir,53.0,5,59.0,37.0,55.0,56.0,58.0,77.0,11.0,Tata 1mg,-24.0,"Stronghold: high demand, high Truemeds",33
+Karnataka,70.6,5,83.0,94.0,47.0,56.0,73.0,31.0,2.0,Tata 1mg,39.6,"White space: high demand, low Truemeds",2
+Kerala,50.8,5,58.0,42.0,21.0,89.0,44.0,12.0,2.0,Tata 1mg,38.8,"White space: high demand, low Truemeds",3
+Puducherry,54.0,5,100.0,44.0,52.0,21.0,53.0,20.0,2.0,Apollo 24|7,34.0,"White space: high demand, low Truemeds",4
+Telangana,68.8,5,94.0,73.0,100.0,19.0,58.0,20.0,2.0,Apollo 24|7,48.8,"White space: high demand, low Truemeds",1
+Chandigarh,64.6,5,55.0,79.0,55.0,54.0,80.0,32.0,4.0,Tata 1mg,32.6,"White space: high demand, low Truemeds",7
+Uttarakhand,54.4,5,52.0,43.0,52.0,69.0,56.0,35.0,5.0,Tata 1mg,19.4,"White space: high demand, low Truemeds",11

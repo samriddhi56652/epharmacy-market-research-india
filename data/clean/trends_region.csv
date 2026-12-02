@@ -1,0 +1,685 @@
+query_id,term,region,measure,value,raw_value,is_lt1,is_blank,source_file,source_line
+F1,truemeds + true meds + trumeds,Tripura,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,4
+F1,truemeds + true meds + trumeds,Jammu and Kashmir,share_pct,11.0,11%,False,False,F1_brands_subregion.csv,5
+F1,truemeds + true meds + trumeds,Assam,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,6
+F1,truemeds + true meds + trumeds,Bihar,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,7
+F1,truemeds + true meds + trumeds,Maharashtra,share_pct,6.0,6%,False,False,F1_brands_subregion.csv,8
+F1,truemeds + true meds + trumeds,Odisha,share_pct,6.0,6%,False,False,F1_brands_subregion.csv,9
+F1,truemeds + true meds + trumeds,Jharkhand,share_pct,7.0,7%,False,False,F1_brands_subregion.csv,10
+F1,truemeds + true meds + trumeds,West Bengal,share_pct,4.0,4%,False,False,F1_brands_subregion.csv,11
+F1,truemeds + true meds + trumeds,Delhi,share_pct,3.0,3%,False,False,F1_brands_subregion.csv,12
+F1,truemeds + true meds + trumeds,Uttar Pradesh,share_pct,5.0,5%,False,False,F1_brands_subregion.csv,13
+F1,truemeds + true meds + trumeds,Dadra and Nagar Haveli,share_pct,8.0,8%,False,False,F1_brands_subregion.csv,14
+F1,truemeds + true meds + trumeds,Sikkim,share_pct,7.0,7%,False,False,F1_brands_subregion.csv,15
+F1,truemeds + true meds + trumeds,Daman and Diu,share_pct,6.0,6%,False,False,F1_brands_subregion.csv,16
+F1,truemeds + true meds + trumeds,Nagaland,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,17
+F1,truemeds + true meds + trumeds,Haryana,share_pct,3.0,3%,False,False,F1_brands_subregion.csv,18
+F1,truemeds + true meds + trumeds,Goa,share_pct,3.0,3%,False,False,F1_brands_subregion.csv,19
+F1,truemeds + true meds + trumeds,Uttarakhand,share_pct,5.0,5%,False,False,F1_brands_subregion.csv,20
+F1,truemeds + true meds + trumeds,Meghalaya,share_pct,8.0,8%,False,False,F1_brands_subregion.csv,21
+F1,truemeds + true meds + trumeds,Rajasthan,share_pct,5.0,5%,False,False,F1_brands_subregion.csv,22
+F1,truemeds + true meds + trumeds,Mizoram,share_pct,11.0,11%,False,False,F1_brands_subregion.csv,23
+F1,truemeds + true meds + trumeds,Himachal Pradesh,share_pct,7.0,7%,False,False,F1_brands_subregion.csv,24
+F1,truemeds + true meds + trumeds,Chandigarh,share_pct,4.0,4%,False,False,F1_brands_subregion.csv,25
+F1,truemeds + true meds + trumeds,Karnataka,share_pct,2.0,2%,False,False,F1_brands_subregion.csv,26
+F1,truemeds + true meds + trumeds,Madhya Pradesh,share_pct,5.0,5%,False,False,F1_brands_subregion.csv,27
+F1,truemeds + true meds + trumeds,Manipur,share_pct,8.0,8%,False,False,F1_brands_subregion.csv,28
+F1,truemeds + true meds + trumeds,Chhattisgarh,share_pct,4.0,4%,False,False,F1_brands_subregion.csv,29
+F1,truemeds + true meds + trumeds,Andaman and Nicobar Islands,share_pct,4.0,4%,False,False,F1_brands_subregion.csv,30
+F1,truemeds + true meds + trumeds,Punjab,share_pct,4.0,4%,False,False,F1_brands_subregion.csv,31
+F1,truemeds + true meds + trumeds,Telangana,share_pct,2.0,2%,False,False,F1_brands_subregion.csv,32
+F1,truemeds + true meds + trumeds,Gujarat,share_pct,3.0,3%,False,False,F1_brands_subregion.csv,33
+F1,truemeds + true meds + trumeds,Arunachal Pradesh,share_pct,6.0,6%,False,False,F1_brands_subregion.csv,34
+F1,truemeds + true meds + trumeds,Puducherry,share_pct,2.0,2%,False,False,F1_brands_subregion.csv,35
+F1,truemeds + true meds + trumeds,Andhra Pradesh,share_pct,2.0,2%,False,False,F1_brands_subregion.csv,36
+F1,truemeds + true meds + trumeds,Tamil Nadu,share_pct,1.0,1%,False,False,F1_brands_subregion.csv,37
+F1,truemeds + true meds + trumeds,Kerala,share_pct,2.0,2%,False,False,F1_brands_subregion.csv,38
+F1,truemeds + true meds + trumeds,Lakshadweep,share_pct,,,False,True,F1_brands_subregion.csv,39
+F1,pharmeasy + pharm easy,Tripura,share_pct,17.0,17%,False,False,F1_brands_subregion.csv,4
+F1,pharmeasy + pharm easy,Jammu and Kashmir,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,5
+F1,pharmeasy + pharm easy,Assam,share_pct,16.0,16%,False,False,F1_brands_subregion.csv,6
+F1,pharmeasy + pharm easy,Bihar,share_pct,16.0,16%,False,False,F1_brands_subregion.csv,7
+F1,pharmeasy + pharm easy,Maharashtra,share_pct,20.0,20%,False,False,F1_brands_subregion.csv,8
+F1,pharmeasy + pharm easy,Odisha,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,9
+F1,pharmeasy + pharm easy,Jharkhand,share_pct,13.0,13%,False,False,F1_brands_subregion.csv,10
+F1,pharmeasy + pharm easy,West Bengal,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,11
+F1,pharmeasy + pharm easy,Delhi,share_pct,11.0,11%,False,False,F1_brands_subregion.csv,12
+F1,pharmeasy + pharm easy,Uttar Pradesh,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,13
+F1,pharmeasy + pharm easy,Dadra and Nagar Haveli,share_pct,17.0,17%,False,False,F1_brands_subregion.csv,14
+F1,pharmeasy + pharm easy,Sikkim,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,15
+F1,pharmeasy + pharm easy,Daman and Diu,share_pct,18.0,18%,False,False,F1_brands_subregion.csv,16
+F1,pharmeasy + pharm easy,Nagaland,share_pct,17.0,17%,False,False,F1_brands_subregion.csv,17
+F1,pharmeasy + pharm easy,Haryana,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,18
+F1,pharmeasy + pharm easy,Goa,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,19
+F1,pharmeasy + pharm easy,Uttarakhand,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,20
+F1,pharmeasy + pharm easy,Meghalaya,share_pct,15.0,15%,False,False,F1_brands_subregion.csv,21
+F1,pharmeasy + pharm easy,Rajasthan,share_pct,13.0,13%,False,False,F1_brands_subregion.csv,22
+F1,pharmeasy + pharm easy,Mizoram,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,23
+F1,pharmeasy + pharm easy,Himachal Pradesh,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,24
+F1,pharmeasy + pharm easy,Chandigarh,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,25
+F1,pharmeasy + pharm easy,Karnataka,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,26
+F1,pharmeasy + pharm easy,Madhya Pradesh,share_pct,15.0,15%,False,False,F1_brands_subregion.csv,27
+F1,pharmeasy + pharm easy,Manipur,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,28
+F1,pharmeasy + pharm easy,Chhattisgarh,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,29
+F1,pharmeasy + pharm easy,Andaman and Nicobar Islands,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,30
+F1,pharmeasy + pharm easy,Punjab,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,31
+F1,pharmeasy + pharm easy,Telangana,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,32
+F1,pharmeasy + pharm easy,Gujarat,share_pct,15.0,15%,False,False,F1_brands_subregion.csv,33
+F1,pharmeasy + pharm easy,Arunachal Pradesh,share_pct,13.0,13%,False,False,F1_brands_subregion.csv,34
+F1,pharmeasy + pharm easy,Puducherry,share_pct,6.0,6%,False,False,F1_brands_subregion.csv,35
+F1,pharmeasy + pharm easy,Andhra Pradesh,share_pct,8.0,8%,False,False,F1_brands_subregion.csv,36
+F1,pharmeasy + pharm easy,Tamil Nadu,share_pct,6.0,6%,False,False,F1_brands_subregion.csv,37
+F1,pharmeasy + pharm easy,Kerala,share_pct,8.0,8%,False,False,F1_brands_subregion.csv,38
+F1,pharmeasy + pharm easy,Lakshadweep,share_pct,,,False,True,F1_brands_subregion.csv,39
+F1,1mg + tata1mg,Tripura,share_pct,34.0,34%,False,False,F1_brands_subregion.csv,4
+F1,1mg + tata1mg,Jammu and Kashmir,share_pct,45.0,45%,False,False,F1_brands_subregion.csv,5
+F1,1mg + tata1mg,Assam,share_pct,41.0,41%,False,False,F1_brands_subregion.csv,6
+F1,1mg + tata1mg,Bihar,share_pct,45.0,45%,False,False,F1_brands_subregion.csv,7
+F1,1mg + tata1mg,Maharashtra,share_pct,47.0,47%,False,False,F1_brands_subregion.csv,8
+F1,1mg + tata1mg,Odisha,share_pct,39.0,39%,False,False,F1_brands_subregion.csv,9
+F1,1mg + tata1mg,Jharkhand,share_pct,44.0,44%,False,False,F1_brands_subregion.csv,10
+F1,1mg + tata1mg,West Bengal,share_pct,39.0,39%,False,False,F1_brands_subregion.csv,11
+F1,1mg + tata1mg,Delhi,share_pct,48.0,48%,False,False,F1_brands_subregion.csv,12
+F1,1mg + tata1mg,Uttar Pradesh,share_pct,48.0,48%,False,False,F1_brands_subregion.csv,13
+F1,1mg + tata1mg,Dadra and Nagar Haveli,share_pct,44.0,44%,False,False,F1_brands_subregion.csv,14
+F1,1mg + tata1mg,Sikkim,share_pct,47.0,47%,False,False,F1_brands_subregion.csv,15
+F1,1mg + tata1mg,Daman and Diu,share_pct,43.0,43%,False,False,F1_brands_subregion.csv,16
+F1,1mg + tata1mg,Nagaland,share_pct,36.0,36%,False,False,F1_brands_subregion.csv,17
+F1,1mg + tata1mg,Haryana,share_pct,52.0,52%,False,False,F1_brands_subregion.csv,18
+F1,1mg + tata1mg,Goa,share_pct,33.0,33%,False,False,F1_brands_subregion.csv,19
+F1,1mg + tata1mg,Uttarakhand,share_pct,48.0,48%,False,False,F1_brands_subregion.csv,20
+F1,1mg + tata1mg,Meghalaya,share_pct,44.0,44%,False,False,F1_brands_subregion.csv,21
+F1,1mg + tata1mg,Rajasthan,share_pct,46.0,46%,False,False,F1_brands_subregion.csv,22
+F1,1mg + tata1mg,Mizoram,share_pct,45.0,45%,False,False,F1_brands_subregion.csv,23
+F1,1mg + tata1mg,Himachal Pradesh,share_pct,49.0,49%,False,False,F1_brands_subregion.csv,24
+F1,1mg + tata1mg,Chandigarh,share_pct,47.0,47%,False,False,F1_brands_subregion.csv,25
+F1,1mg + tata1mg,Karnataka,share_pct,39.0,39%,False,False,F1_brands_subregion.csv,26
+F1,1mg + tata1mg,Madhya Pradesh,share_pct,50.0,50%,False,False,F1_brands_subregion.csv,27
+F1,1mg + tata1mg,Manipur,share_pct,51.0,51%,False,False,F1_brands_subregion.csv,28
+F1,1mg + tata1mg,Chhattisgarh,share_pct,49.0,49%,False,False,F1_brands_subregion.csv,29
+F1,1mg + tata1mg,Andaman and Nicobar Islands,share_pct,23.0,23%,False,False,F1_brands_subregion.csv,30
+F1,1mg + tata1mg,Punjab,share_pct,47.0,47%,False,False,F1_brands_subregion.csv,31
+F1,1mg + tata1mg,Telangana,share_pct,34.0,34%,False,False,F1_brands_subregion.csv,32
+F1,1mg + tata1mg,Gujarat,share_pct,41.0,41%,False,False,F1_brands_subregion.csv,33
+F1,1mg + tata1mg,Arunachal Pradesh,share_pct,42.0,42%,False,False,F1_brands_subregion.csv,34
+F1,1mg + tata1mg,Puducherry,share_pct,36.0,36%,False,False,F1_brands_subregion.csv,35
+F1,1mg + tata1mg,Andhra Pradesh,share_pct,31.0,31%,False,False,F1_brands_subregion.csv,36
+F1,1mg + tata1mg,Tamil Nadu,share_pct,31.0,31%,False,False,F1_brands_subregion.csv,37
+F1,1mg + tata1mg,Kerala,share_pct,56.0,56%,False,False,F1_brands_subregion.csv,38
+F1,1mg + tata1mg,Lakshadweep,share_pct,,,False,True,F1_brands_subregion.csv,39
+F1,netmeds,Tripura,share_pct,24.0,24%,False,False,F1_brands_subregion.csv,4
+F1,netmeds,Jammu and Kashmir,share_pct,27.0,27%,False,False,F1_brands_subregion.csv,5
+F1,netmeds,Assam,share_pct,24.0,24%,False,False,F1_brands_subregion.csv,6
+F1,netmeds,Bihar,share_pct,22.0,22%,False,False,F1_brands_subregion.csv,7
+F1,netmeds,Maharashtra,share_pct,13.0,13%,False,False,F1_brands_subregion.csv,8
+F1,netmeds,Odisha,share_pct,18.0,18%,False,False,F1_brands_subregion.csv,9
+F1,netmeds,Jharkhand,share_pct,22.0,22%,False,False,F1_brands_subregion.csv,10
+F1,netmeds,West Bengal,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,11
+F1,netmeds,Delhi,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,12
+F1,netmeds,Uttar Pradesh,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,13
+F1,netmeds,Dadra and Nagar Haveli,share_pct,22.0,22%,False,False,F1_brands_subregion.csv,14
+F1,netmeds,Sikkim,share_pct,20.0,20%,False,False,F1_brands_subregion.csv,15
+F1,netmeds,Daman and Diu,share_pct,17.0,17%,False,False,F1_brands_subregion.csv,16
+F1,netmeds,Nagaland,share_pct,29.0,29%,False,False,F1_brands_subregion.csv,17
+F1,netmeds,Haryana,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,18
+F1,netmeds,Goa,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,19
+F1,netmeds,Uttarakhand,share_pct,17.0,17%,False,False,F1_brands_subregion.csv,20
+F1,netmeds,Meghalaya,share_pct,22.0,22%,False,False,F1_brands_subregion.csv,21
+F1,netmeds,Rajasthan,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,22
+F1,netmeds,Mizoram,share_pct,19.0,19%,False,False,F1_brands_subregion.csv,23
+F1,netmeds,Himachal Pradesh,share_pct,20.0,20%,False,False,F1_brands_subregion.csv,24
+F1,netmeds,Chandigarh,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,25
+F1,netmeds,Karnataka,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,26
+F1,netmeds,Madhya Pradesh,share_pct,19.0,19%,False,False,F1_brands_subregion.csv,27
+F1,netmeds,Manipur,share_pct,20.0,20%,False,False,F1_brands_subregion.csv,28
+F1,netmeds,Chhattisgarh,share_pct,17.0,17%,False,False,F1_brands_subregion.csv,29
+F1,netmeds,Andaman and Nicobar Islands,share_pct,19.0,19%,False,False,F1_brands_subregion.csv,30
+F1,netmeds,Punjab,share_pct,16.0,16%,False,False,F1_brands_subregion.csv,31
+F1,netmeds,Telangana,share_pct,7.0,7%,False,False,F1_brands_subregion.csv,32
+F1,netmeds,Gujarat,share_pct,11.0,11%,False,False,F1_brands_subregion.csv,33
+F1,netmeds,Arunachal Pradesh,share_pct,29.0,29%,False,False,F1_brands_subregion.csv,34
+F1,netmeds,Puducherry,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,35
+F1,netmeds,Andhra Pradesh,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,36
+F1,netmeds,Tamil Nadu,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,37
+F1,netmeds,Kerala,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,38
+F1,netmeds,Lakshadweep,share_pct,,,False,True,F1_brands_subregion.csv,39
+F1,apollo pharmacy + apollo 24 7,Tripura,share_pct,13.0,13%,False,False,F1_brands_subregion.csv,4
+F1,apollo pharmacy + apollo 24 7,Jammu and Kashmir,share_pct,7.0,7%,False,False,F1_brands_subregion.csv,5
+F1,apollo pharmacy + apollo 24 7,Assam,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,6
+F1,apollo pharmacy + apollo 24 7,Bihar,share_pct,8.0,8%,False,False,F1_brands_subregion.csv,7
+F1,apollo pharmacy + apollo 24 7,Maharashtra,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,8
+F1,apollo pharmacy + apollo 24 7,Odisha,share_pct,25.0,25%,False,False,F1_brands_subregion.csv,9
+F1,apollo pharmacy + apollo 24 7,Jharkhand,share_pct,14.0,14%,False,False,F1_brands_subregion.csv,10
+F1,apollo pharmacy + apollo 24 7,West Bengal,share_pct,31.0,31%,False,False,F1_brands_subregion.csv,11
+F1,apollo pharmacy + apollo 24 7,Delhi,share_pct,28.0,28%,False,False,F1_brands_subregion.csv,12
+F1,apollo pharmacy + apollo 24 7,Uttar Pradesh,share_pct,21.0,21%,False,False,F1_brands_subregion.csv,13
+F1,apollo pharmacy + apollo 24 7,Dadra and Nagar Haveli,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,14
+F1,apollo pharmacy + apollo 24 7,Sikkim,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,15
+F1,apollo pharmacy + apollo 24 7,Daman and Diu,share_pct,16.0,16%,False,False,F1_brands_subregion.csv,16
+F1,apollo pharmacy + apollo 24 7,Nagaland,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,17
+F1,apollo pharmacy + apollo 24 7,Haryana,share_pct,26.0,26%,False,False,F1_brands_subregion.csv,18
+F1,apollo pharmacy + apollo 24 7,Goa,share_pct,42.0,42%,False,False,F1_brands_subregion.csv,19
+F1,apollo pharmacy + apollo 24 7,Uttarakhand,share_pct,21.0,21%,False,False,F1_brands_subregion.csv,20
+F1,apollo pharmacy + apollo 24 7,Meghalaya,share_pct,11.0,11%,False,False,F1_brands_subregion.csv,21
+F1,apollo pharmacy + apollo 24 7,Rajasthan,share_pct,22.0,22%,False,False,F1_brands_subregion.csv,22
+F1,apollo pharmacy + apollo 24 7,Mizoram,share_pct,13.0,13%,False,False,F1_brands_subregion.csv,23
+F1,apollo pharmacy + apollo 24 7,Himachal Pradesh,share_pct,12.0,12%,False,False,F1_brands_subregion.csv,24
+F1,apollo pharmacy + apollo 24 7,Chandigarh,share_pct,25.0,25%,False,False,F1_brands_subregion.csv,25
+F1,apollo pharmacy + apollo 24 7,Karnataka,share_pct,38.0,38%,False,False,F1_brands_subregion.csv,26
+F1,apollo pharmacy + apollo 24 7,Madhya Pradesh,share_pct,11.0,11%,False,False,F1_brands_subregion.csv,27
+F1,apollo pharmacy + apollo 24 7,Manipur,share_pct,9.0,9%,False,False,F1_brands_subregion.csv,28
+F1,apollo pharmacy + apollo 24 7,Chhattisgarh,share_pct,20.0,20%,False,False,F1_brands_subregion.csv,29
+F1,apollo pharmacy + apollo 24 7,Andaman and Nicobar Islands,share_pct,42.0,42%,False,False,F1_brands_subregion.csv,30
+F1,apollo pharmacy + apollo 24 7,Punjab,share_pct,23.0,23%,False,False,F1_brands_subregion.csv,31
+F1,apollo pharmacy + apollo 24 7,Telangana,share_pct,48.0,48%,False,False,F1_brands_subregion.csv,32
+F1,apollo pharmacy + apollo 24 7,Gujarat,share_pct,30.0,30%,False,False,F1_brands_subregion.csv,33
+F1,apollo pharmacy + apollo 24 7,Arunachal Pradesh,share_pct,10.0,10%,False,False,F1_brands_subregion.csv,34
+F1,apollo pharmacy + apollo 24 7,Puducherry,share_pct,47.0,47%,False,False,F1_brands_subregion.csv,35
+F1,apollo pharmacy + apollo 24 7,Andhra Pradesh,share_pct,49.0,49%,False,False,F1_brands_subregion.csv,36
+F1,apollo pharmacy + apollo 24 7,Tamil Nadu,share_pct,52.0,52%,False,False,F1_brands_subregion.csv,37
+F1,apollo pharmacy + apollo 24 7,Kerala,share_pct,20.0,20%,False,False,F1_brands_subregion.csv,38
+F1,apollo pharmacy + apollo 24 7,Lakshadweep,share_pct,,,False,True,F1_brands_subregion.csv,39
+F2,generic medicine,Telangana,interest_index,100.0,100,False,False,F2_subregion_generic_medicine.csv,4
+F2,generic medicine,Maharashtra,interest_index,89.0,89,False,False,F2_subregion_generic_medicine.csv,5
+F2,generic medicine,Tripura,interest_index,82.0,82,False,False,F2_subregion_generic_medicine.csv,6
+F2,generic medicine,Daman and Diu,interest_index,72.0,72,False,False,F2_subregion_generic_medicine.csv,7
+F2,generic medicine,Goa,interest_index,68.0,68,False,False,F2_subregion_generic_medicine.csv,8
+F2,generic medicine,Andhra Pradesh,interest_index,68.0,68,False,False,F2_subregion_generic_medicine.csv,9
+F2,generic medicine,West Bengal,interest_index,66.0,66,False,False,F2_subregion_generic_medicine.csv,10
+F2,generic medicine,Delhi,interest_index,63.0,63,False,False,F2_subregion_generic_medicine.csv,11
+F2,generic medicine,Sikkim,interest_index,62.0,62,False,False,F2_subregion_generic_medicine.csv,12
+F2,generic medicine,Jharkhand,interest_index,61.0,61,False,False,F2_subregion_generic_medicine.csv,13
+F2,generic medicine,Chhattisgarh,interest_index,58.0,58,False,False,F2_subregion_generic_medicine.csv,14
+F2,generic medicine,Odisha,interest_index,58.0,58,False,False,F2_subregion_generic_medicine.csv,15
+F2,generic medicine,Chandigarh,interest_index,55.0,55,False,False,F2_subregion_generic_medicine.csv,16
+F2,generic medicine,Jammu and Kashmir,interest_index,55.0,55,False,False,F2_subregion_generic_medicine.csv,17
+F2,generic medicine,Haryana,interest_index,52.0,52,False,False,F2_subregion_generic_medicine.csv,18
+F2,generic medicine,Puducherry,interest_index,52.0,52,False,False,F2_subregion_generic_medicine.csv,19
+F2,generic medicine,Dadra and Nagar Haveli,interest_index,52.0,52,False,False,F2_subregion_generic_medicine.csv,20
+F2,generic medicine,Uttarakhand,interest_index,52.0,52,False,False,F2_subregion_generic_medicine.csv,21
+F2,generic medicine,Uttar Pradesh,interest_index,51.0,51,False,False,F2_subregion_generic_medicine.csv,22
+F2,generic medicine,Manipur,interest_index,51.0,51,False,False,F2_subregion_generic_medicine.csv,23
+F2,generic medicine,Bihar,interest_index,49.0,49,False,False,F2_subregion_generic_medicine.csv,24
+F2,generic medicine,Assam,interest_index,49.0,49,False,False,F2_subregion_generic_medicine.csv,25
+F2,generic medicine,Karnataka,interest_index,47.0,47,False,False,F2_subregion_generic_medicine.csv,26
+F2,generic medicine,Gujarat,interest_index,47.0,47,False,False,F2_subregion_generic_medicine.csv,27
+F2,generic medicine,Madhya Pradesh,interest_index,42.0,42,False,False,F2_subregion_generic_medicine.csv,28
+F2,generic medicine,Himachal Pradesh,interest_index,38.0,38,False,False,F2_subregion_generic_medicine.csv,29
+F2,generic medicine,Nagaland,interest_index,36.0,36,False,False,F2_subregion_generic_medicine.csv,30
+F2,generic medicine,Punjab,interest_index,36.0,36,False,False,F2_subregion_generic_medicine.csv,31
+F2,generic medicine,Tamil Nadu,interest_index,33.0,33,False,False,F2_subregion_generic_medicine.csv,32
+F2,generic medicine,Rajasthan,interest_index,32.0,32,False,False,F2_subregion_generic_medicine.csv,33
+F2,generic medicine,Arunachal Pradesh,interest_index,32.0,32,False,False,F2_subregion_generic_medicine.csv,34
+F2,generic medicine,Meghalaya,interest_index,28.0,28,False,False,F2_subregion_generic_medicine.csv,35
+F2,generic medicine,Kerala,interest_index,21.0,21,False,False,F2_subregion_generic_medicine.csv,36
+F2,generic medicine,Mizoram,interest_index,21.0,21,False,False,F2_subregion_generic_medicine.csv,37
+F2,generic medicine,Lakshadweep,interest_index,,,False,True,F2_subregion_generic_medicine.csv,38
+F2,generic medicine,Andaman and Nicobar Islands,interest_index,,,False,True,F2_subregion_generic_medicine.csv,39
+F2,jan aushadhi,Bihar,interest_index,100.0,100,False,False,F2_subregion_jan_aushadhi.csv,4
+F2,jan aushadhi,Kerala,interest_index,89.0,89,False,False,F2_subregion_jan_aushadhi.csv,5
+F2,jan aushadhi,Uttar Pradesh,interest_index,81.0,81,False,False,F2_subregion_jan_aushadhi.csv,6
+F2,jan aushadhi,Delhi,interest_index,76.0,76,False,False,F2_subregion_jan_aushadhi.csv,7
+F2,jan aushadhi,Uttarakhand,interest_index,69.0,69,False,False,F2_subregion_jan_aushadhi.csv,8
+F2,jan aushadhi,Odisha,interest_index,64.0,64,False,False,F2_subregion_jan_aushadhi.csv,9
+F2,jan aushadhi,Karnataka,interest_index,56.0,56,False,False,F2_subregion_jan_aushadhi.csv,10
+F2,jan aushadhi,Jammu and Kashmir,interest_index,56.0,56,False,False,F2_subregion_jan_aushadhi.csv,11
+F2,jan aushadhi,Chandigarh,interest_index,54.0,54,False,False,F2_subregion_jan_aushadhi.csv,12
+F2,jan aushadhi,West Bengal,interest_index,53.0,53,False,False,F2_subregion_jan_aushadhi.csv,13
+F2,jan aushadhi,Daman and Diu,interest_index,44.0,44,False,False,F2_subregion_jan_aushadhi.csv,14
+F2,jan aushadhi,Haryana,interest_index,43.0,43,False,False,F2_subregion_jan_aushadhi.csv,15
+F2,jan aushadhi,Jharkhand,interest_index,42.0,42,False,False,F2_subregion_jan_aushadhi.csv,16
+F2,jan aushadhi,Punjab,interest_index,42.0,42,False,False,F2_subregion_jan_aushadhi.csv,17
+F2,jan aushadhi,Rajasthan,interest_index,41.0,41,False,False,F2_subregion_jan_aushadhi.csv,18
+F2,jan aushadhi,Manipur,interest_index,39.0,39,False,False,F2_subregion_jan_aushadhi.csv,19
+F2,jan aushadhi,Madhya Pradesh,interest_index,38.0,38,False,False,F2_subregion_jan_aushadhi.csv,20
+F2,jan aushadhi,Sikkim,interest_index,33.0,33,False,False,F2_subregion_jan_aushadhi.csv,21
+F2,jan aushadhi,Gujarat,interest_index,31.0,31,False,False,F2_subregion_jan_aushadhi.csv,22
+F2,jan aushadhi,Chhattisgarh,interest_index,29.0,29,False,False,F2_subregion_jan_aushadhi.csv,23
+F2,jan aushadhi,Dadra and Nagar Haveli,interest_index,26.0,26,False,False,F2_subregion_jan_aushadhi.csv,24
+F2,jan aushadhi,Himachal Pradesh,interest_index,24.0,24,False,False,F2_subregion_jan_aushadhi.csv,25
+F2,jan aushadhi,Puducherry,interest_index,21.0,21,False,False,F2_subregion_jan_aushadhi.csv,26
+F2,jan aushadhi,Arunachal Pradesh,interest_index,20.0,20,False,False,F2_subregion_jan_aushadhi.csv,27
+F2,jan aushadhi,Maharashtra,interest_index,19.0,19,False,False,F2_subregion_jan_aushadhi.csv,28
+F2,jan aushadhi,Telangana,interest_index,19.0,19,False,False,F2_subregion_jan_aushadhi.csv,29
+F2,jan aushadhi,Assam,interest_index,19.0,19,False,False,F2_subregion_jan_aushadhi.csv,30
+F2,jan aushadhi,Tamil Nadu,interest_index,17.0,17,False,False,F2_subregion_jan_aushadhi.csv,31
+F2,jan aushadhi,Andhra Pradesh,interest_index,17.0,17,False,False,F2_subregion_jan_aushadhi.csv,32
+F2,jan aushadhi,Goa,interest_index,17.0,17,False,False,F2_subregion_jan_aushadhi.csv,33
+F2,jan aushadhi,Andaman and Nicobar Islands,interest_index,16.0,16,False,False,F2_subregion_jan_aushadhi.csv,34
+F2,jan aushadhi,Tripura,interest_index,15.0,15,False,False,F2_subregion_jan_aushadhi.csv,35
+F2,jan aushadhi,Meghalaya,interest_index,11.0,11,False,False,F2_subregion_jan_aushadhi.csv,36
+F2,jan aushadhi,Nagaland,interest_index,11.0,11,False,False,F2_subregion_jan_aushadhi.csv,37
+F2,jan aushadhi,Mizoram,interest_index,9.0,9,False,False,F2_subregion_jan_aushadhi.csv,38
+F2,jan aushadhi,Lakshadweep,interest_index,,,False,True,F2_subregion_jan_aushadhi.csv,39
+F2,medicine delivery,Delhi,interest_index,100.0,100,False,False,F2_subregion_medicine_delivery.csv,4
+F2,medicine delivery,Karnataka,interest_index,94.0,94,False,False,F2_subregion_medicine_delivery.csv,5
+F2,medicine delivery,Chandigarh,interest_index,79.0,79,False,False,F2_subregion_medicine_delivery.csv,6
+F2,medicine delivery,Telangana,interest_index,73.0,73,False,False,F2_subregion_medicine_delivery.csv,7
+F2,medicine delivery,Haryana,interest_index,71.0,71,False,False,F2_subregion_medicine_delivery.csv,8
+F2,medicine delivery,Goa,interest_index,59.0,59,False,False,F2_subregion_medicine_delivery.csv,9
+F2,medicine delivery,Maharashtra,interest_index,55.0,55,False,False,F2_subregion_medicine_delivery.csv,10
+F2,medicine delivery,West Bengal,interest_index,53.0,53,False,False,F2_subregion_medicine_delivery.csv,11
+F2,medicine delivery,Sikkim,interest_index,50.0,50,False,False,F2_subregion_medicine_delivery.csv,12
+F2,medicine delivery,Andaman and Nicobar Islands,interest_index,47.0,47,False,False,F2_subregion_medicine_delivery.csv,13
+F2,medicine delivery,Puducherry,interest_index,44.0,44,False,False,F2_subregion_medicine_delivery.csv,14
+F2,medicine delivery,Uttarakhand,interest_index,43.0,43,False,False,F2_subregion_medicine_delivery.csv,15
+F2,medicine delivery,Tamil Nadu,interest_index,43.0,43,False,False,F2_subregion_medicine_delivery.csv,16
+F2,medicine delivery,Kerala,interest_index,42.0,42,False,False,F2_subregion_medicine_delivery.csv,17
+F2,medicine delivery,Punjab,interest_index,41.0,41,False,False,F2_subregion_medicine_delivery.csv,18
+F2,medicine delivery,Daman and Diu,interest_index,40.0,40,False,False,F2_subregion_medicine_delivery.csv,19
+F2,medicine delivery,Odisha,interest_index,40.0,40,False,False,F2_subregion_medicine_delivery.csv,20
+F2,medicine delivery,Uttar Pradesh,interest_index,39.0,39,False,False,F2_subregion_medicine_delivery.csv,21
+F2,medicine delivery,Tripura,interest_index,39.0,39,False,False,F2_subregion_medicine_delivery.csv,22
+F2,medicine delivery,Jharkhand,interest_index,38.0,38,False,False,F2_subregion_medicine_delivery.csv,23
+F2,medicine delivery,Andhra Pradesh,interest_index,38.0,38,False,False,F2_subregion_medicine_delivery.csv,24
+F2,medicine delivery,Jammu and Kashmir,interest_index,37.0,37,False,False,F2_subregion_medicine_delivery.csv,25
+F2,medicine delivery,Assam,interest_index,37.0,37,False,False,F2_subregion_medicine_delivery.csv,26
+F2,medicine delivery,Gujarat,interest_index,34.0,34,False,False,F2_subregion_medicine_delivery.csv,27
+F2,medicine delivery,Dadra and Nagar Haveli,interest_index,32.0,32,False,False,F2_subregion_medicine_delivery.csv,28
+F2,medicine delivery,Bihar,interest_index,32.0,32,False,False,F2_subregion_medicine_delivery.csv,29
+F2,medicine delivery,Meghalaya,interest_index,31.0,31,False,False,F2_subregion_medicine_delivery.csv,30
+F2,medicine delivery,Chhattisgarh,interest_index,29.0,29,False,False,F2_subregion_medicine_delivery.csv,31
+F2,medicine delivery,Rajasthan,interest_index,27.0,27,False,False,F2_subregion_medicine_delivery.csv,32
+F2,medicine delivery,Madhya Pradesh,interest_index,26.0,26,False,False,F2_subregion_medicine_delivery.csv,33
+F2,medicine delivery,Arunachal Pradesh,interest_index,26.0,26,False,False,F2_subregion_medicine_delivery.csv,34
+F2,medicine delivery,Manipur,interest_index,24.0,24,False,False,F2_subregion_medicine_delivery.csv,35
+F2,medicine delivery,Nagaland,interest_index,24.0,24,False,False,F2_subregion_medicine_delivery.csv,36
+F2,medicine delivery,Himachal Pradesh,interest_index,22.0,22,False,False,F2_subregion_medicine_delivery.csv,37
+F2,medicine delivery,Mizoram,interest_index,15.0,15,False,False,F2_subregion_medicine_delivery.csv,38
+F2,medicine delivery,Lakshadweep,interest_index,,,False,True,F2_subregion_medicine_delivery.csv,39
+F2,online medicine,Delhi,interest_index,100.0,100,False,False,F2_subregion_online_medicine.csv,4
+F2,online medicine,West Bengal,interest_index,80.0,80,False,False,F2_subregion_online_medicine.csv,5
+F2,online medicine,Sikkim,interest_index,80.0,80,False,False,F2_subregion_online_medicine.csv,6
+F2,online medicine,Chandigarh,interest_index,80.0,80,False,False,F2_subregion_online_medicine.csv,7
+F2,online medicine,Karnataka,interest_index,73.0,73,False,False,F2_subregion_online_medicine.csv,8
+F2,online medicine,Haryana,interest_index,71.0,71,False,False,F2_subregion_online_medicine.csv,9
+F2,online medicine,Dadra and Nagar Haveli,interest_index,67.0,67,False,False,F2_subregion_online_medicine.csv,10
+F2,online medicine,Maharashtra,interest_index,67.0,67,False,False,F2_subregion_online_medicine.csv,11
+F2,online medicine,Odisha,interest_index,67.0,67,False,False,F2_subregion_online_medicine.csv,12
+F2,online medicine,Assam,interest_index,65.0,65,False,False,F2_subregion_online_medicine.csv,13
+F2,online medicine,Tripura,interest_index,64.0,64,False,False,F2_subregion_online_medicine.csv,14
+F2,online medicine,Andaman and Nicobar Islands,interest_index,63.0,63,False,False,F2_subregion_online_medicine.csv,15
+F2,online medicine,Punjab,interest_index,59.0,59,False,False,F2_subregion_online_medicine.csv,16
+F2,online medicine,Jammu and Kashmir,interest_index,58.0,58,False,False,F2_subregion_online_medicine.csv,17
+F2,online medicine,Telangana,interest_index,58.0,58,False,False,F2_subregion_online_medicine.csv,18
+F2,online medicine,Uttar Pradesh,interest_index,57.0,57,False,False,F2_subregion_online_medicine.csv,19
+F2,online medicine,Goa,interest_index,56.0,56,False,False,F2_subregion_online_medicine.csv,20
+F2,online medicine,Jharkhand,interest_index,56.0,56,False,False,F2_subregion_online_medicine.csv,21
+F2,online medicine,Uttarakhand,interest_index,56.0,56,False,False,F2_subregion_online_medicine.csv,22
+F2,online medicine,Puducherry,interest_index,53.0,53,False,False,F2_subregion_online_medicine.csv,23
+F2,online medicine,Daman and Diu,interest_index,52.0,52,False,False,F2_subregion_online_medicine.csv,24
+F2,online medicine,Gujarat,interest_index,51.0,51,False,False,F2_subregion_online_medicine.csv,25
+F2,online medicine,Tamil Nadu,interest_index,51.0,51,False,False,F2_subregion_online_medicine.csv,26
+F2,online medicine,Meghalaya,interest_index,51.0,51,False,False,F2_subregion_online_medicine.csv,27
+F2,online medicine,Bihar,interest_index,50.0,50,False,False,F2_subregion_online_medicine.csv,28
+F2,online medicine,Nagaland,interest_index,48.0,48,False,False,F2_subregion_online_medicine.csv,29
+F2,online medicine,Himachal Pradesh,interest_index,45.0,45,False,False,F2_subregion_online_medicine.csv,30
+F2,online medicine,Rajasthan,interest_index,44.0,44,False,False,F2_subregion_online_medicine.csv,31
+F2,online medicine,Kerala,interest_index,44.0,44,False,False,F2_subregion_online_medicine.csv,32
+F2,online medicine,Arunachal Pradesh,interest_index,43.0,43,False,False,F2_subregion_online_medicine.csv,33
+F2,online medicine,Andhra Pradesh,interest_index,39.0,39,False,False,F2_subregion_online_medicine.csv,34
+F2,online medicine,Mizoram,interest_index,39.0,39,False,False,F2_subregion_online_medicine.csv,35
+F2,online medicine,Manipur,interest_index,39.0,39,False,False,F2_subregion_online_medicine.csv,36
+F2,online medicine,Chhattisgarh,interest_index,36.0,36,False,False,F2_subregion_online_medicine.csv,37
+F2,online medicine,Madhya Pradesh,interest_index,33.0,33,False,False,F2_subregion_online_medicine.csv,38
+F2,online medicine,Lakshadweep,interest_index,,,False,True,F2_subregion_online_medicine.csv,39
+F2,online pharmacy,Puducherry,interest_index,100.0,100,False,False,F2_subregion_online_pharmacy.csv,4
+F2,online pharmacy,Tamil Nadu,interest_index,98.0,98,False,False,F2_subregion_online_pharmacy.csv,5
+F2,online pharmacy,Telangana,interest_index,94.0,94,False,False,F2_subregion_online_pharmacy.csv,6
+F2,online pharmacy,Daman and Diu,interest_index,91.0,91,False,False,F2_subregion_online_pharmacy.csv,7
+F2,online pharmacy,Karnataka,interest_index,83.0,83,False,False,F2_subregion_online_pharmacy.csv,8
+F2,online pharmacy,Goa,interest_index,78.0,78,False,False,F2_subregion_online_pharmacy.csv,9
+F2,online pharmacy,Maharashtra,interest_index,77.0,77,False,False,F2_subregion_online_pharmacy.csv,10
+F2,online pharmacy,Himachal Pradesh,interest_index,77.0,77,False,False,F2_subregion_online_pharmacy.csv,11
+F2,online pharmacy,Andhra Pradesh,interest_index,72.0,72,False,False,F2_subregion_online_pharmacy.csv,12
+F2,online pharmacy,Delhi,interest_index,69.0,69,False,False,F2_subregion_online_pharmacy.csv,13
+F2,online pharmacy,Andaman and Nicobar Islands,interest_index,63.0,63,False,False,F2_subregion_online_pharmacy.csv,14
+F2,online pharmacy,Dadra and Nagar Haveli,interest_index,60.0,60,False,False,F2_subregion_online_pharmacy.csv,15
+F2,online pharmacy,Jammu and Kashmir,interest_index,59.0,59,False,False,F2_subregion_online_pharmacy.csv,16
+F2,online pharmacy,Kerala,interest_index,58.0,58,False,False,F2_subregion_online_pharmacy.csv,17
+F2,online pharmacy,Haryana,interest_index,57.0,57,False,False,F2_subregion_online_pharmacy.csv,18
+F2,online pharmacy,Sikkim,interest_index,56.0,56,False,False,F2_subregion_online_pharmacy.csv,19
+F2,online pharmacy,Gujarat,interest_index,56.0,56,False,False,F2_subregion_online_pharmacy.csv,20
+F2,online pharmacy,Chandigarh,interest_index,55.0,55,False,False,F2_subregion_online_pharmacy.csv,21
+F2,online pharmacy,West Bengal,interest_index,53.0,53,False,False,F2_subregion_online_pharmacy.csv,22
+F2,online pharmacy,Uttarakhand,interest_index,52.0,52,False,False,F2_subregion_online_pharmacy.csv,23
+F2,online pharmacy,Assam,interest_index,50.0,50,False,False,F2_subregion_online_pharmacy.csv,24
+F2,online pharmacy,Uttar Pradesh,interest_index,48.0,48,False,False,F2_subregion_online_pharmacy.csv,25
+F2,online pharmacy,Punjab,interest_index,45.0,45,False,False,F2_subregion_online_pharmacy.csv,26
+F2,online pharmacy,Manipur,interest_index,44.0,44,False,False,F2_subregion_online_pharmacy.csv,27
+F2,online pharmacy,Madhya Pradesh,interest_index,43.0,43,False,False,F2_subregion_online_pharmacy.csv,28
+F2,online pharmacy,Odisha,interest_index,42.0,42,False,False,F2_subregion_online_pharmacy.csv,29
+F2,online pharmacy,Mizoram,interest_index,41.0,41,False,False,F2_subregion_online_pharmacy.csv,30
+F2,online pharmacy,Meghalaya,interest_index,39.0,39,False,False,F2_subregion_online_pharmacy.csv,31
+F2,online pharmacy,Chhattisgarh,interest_index,39.0,39,False,False,F2_subregion_online_pharmacy.csv,32
+F2,online pharmacy,Tripura,interest_index,36.0,36,False,False,F2_subregion_online_pharmacy.csv,33
+F2,online pharmacy,Rajasthan,interest_index,35.0,35,False,False,F2_subregion_online_pharmacy.csv,34
+F2,online pharmacy,Arunachal Pradesh,interest_index,35.0,35,False,False,F2_subregion_online_pharmacy.csv,35
+F2,online pharmacy,Jharkhand,interest_index,35.0,35,False,False,F2_subregion_online_pharmacy.csv,36
+F2,online pharmacy,Nagaland,interest_index,34.0,34,False,False,F2_subregion_online_pharmacy.csv,37
+F2,online pharmacy,Bihar,interest_index,22.0,22,False,False,F2_subregion_online_pharmacy.csv,38
+F2,online pharmacy,Lakshadweep,interest_index,,,False,True,F2_subregion_online_pharmacy.csv,39
+F5,truemeds + true meds + trumeds,Tripura,interest_index,100.0,100,False,False,F5_truemeds_subregion.csv,4
+F5,truemeds + true meds + trumeds,Jammu and Kashmir,interest_index,77.0,77,False,False,F5_truemeds_subregion.csv,5
+F5,truemeds + true meds + trumeds,Odisha,interest_index,65.0,65,False,False,F5_truemeds_subregion.csv,6
+F5,truemeds + true meds + trumeds,Assam,interest_index,62.0,62,False,False,F5_truemeds_subregion.csv,7
+F5,truemeds + true meds + trumeds,Bihar,interest_index,62.0,62,False,False,F5_truemeds_subregion.csv,8
+F5,truemeds + true meds + trumeds,Maharashtra,interest_index,61.0,61,False,False,F5_truemeds_subregion.csv,9
+F5,truemeds + true meds + trumeds,West Bengal,interest_index,59.0,59,False,False,F5_truemeds_subregion.csv,10
+F5,truemeds + true meds + trumeds,Jharkhand,interest_index,59.0,59,False,False,F5_truemeds_subregion.csv,11
+F5,truemeds + true meds + trumeds,Delhi,interest_index,48.0,48,False,False,F5_truemeds_subregion.csv,12
+F5,truemeds + true meds + trumeds,Uttar Pradesh,interest_index,45.0,45,False,False,F5_truemeds_subregion.csv,13
+F5,truemeds + true meds + trumeds,Dadra and Nagar Haveli,interest_index,44.0,44,False,False,F5_truemeds_subregion.csv,14
+F5,truemeds + true meds + trumeds,Daman and Diu,interest_index,43.0,43,False,False,F5_truemeds_subregion.csv,15
+F5,truemeds + true meds + trumeds,Sikkim,interest_index,42.0,42,False,False,F5_truemeds_subregion.csv,16
+F5,truemeds + true meds + trumeds,Nagaland,interest_index,38.0,38,False,False,F5_truemeds_subregion.csv,17
+F5,truemeds + true meds + trumeds,Haryana,interest_index,37.0,37,False,False,F5_truemeds_subregion.csv,18
+F5,truemeds + true meds + trumeds,Goa,interest_index,37.0,37,False,False,F5_truemeds_subregion.csv,19
+F5,truemeds + true meds + trumeds,Meghalaya,interest_index,36.0,36,False,False,F5_truemeds_subregion.csv,20
+F5,truemeds + true meds + trumeds,Uttarakhand,interest_index,35.0,35,False,False,F5_truemeds_subregion.csv,21
+F5,truemeds + true meds + trumeds,Rajasthan,interest_index,34.0,34,False,False,F5_truemeds_subregion.csv,22
+F5,truemeds + true meds + trumeds,Mizoram,interest_index,33.0,33,False,False,F5_truemeds_subregion.csv,23
+F5,truemeds + true meds + trumeds,Himachal Pradesh,interest_index,33.0,33,False,False,F5_truemeds_subregion.csv,24
+F5,truemeds + true meds + trumeds,Madhya Pradesh,interest_index,32.0,32,False,False,F5_truemeds_subregion.csv,25
+F5,truemeds + true meds + trumeds,Chandigarh,interest_index,32.0,32,False,False,F5_truemeds_subregion.csv,26
+F5,truemeds + true meds + trumeds,Karnataka,interest_index,31.0,31,False,False,F5_truemeds_subregion.csv,27
+F5,truemeds + true meds + trumeds,Manipur,interest_index,30.0,30,False,False,F5_truemeds_subregion.csv,28
+F5,truemeds + true meds + trumeds,Chhattisgarh,interest_index,29.0,29,False,False,F5_truemeds_subregion.csv,29
+F5,truemeds + true meds + trumeds,Andaman and Nicobar Islands,interest_index,28.0,28,False,False,F5_truemeds_subregion.csv,30
+F5,truemeds + true meds + trumeds,Punjab,interest_index,27.0,27,False,False,F5_truemeds_subregion.csv,31
+F5,truemeds + true meds + trumeds,Arunachal Pradesh,interest_index,24.0,24,False,False,F5_truemeds_subregion.csv,32
+F5,truemeds + true meds + trumeds,Gujarat,interest_index,22.0,22,False,False,F5_truemeds_subregion.csv,33
+F5,truemeds + true meds + trumeds,Telangana,interest_index,20.0,20,False,False,F5_truemeds_subregion.csv,34
+F5,truemeds + true meds + trumeds,Andhra Pradesh,interest_index,20.0,20,False,False,F5_truemeds_subregion.csv,35
+F5,truemeds + true meds + trumeds,Puducherry,interest_index,20.0,20,False,False,F5_truemeds_subregion.csv,36
+F5,truemeds + true meds + trumeds,Tamil Nadu,interest_index,15.0,15,False,False,F5_truemeds_subregion.csv,37
+F5,truemeds + true meds + trumeds,Kerala,interest_index,12.0,12,False,False,F5_truemeds_subregion.csv,38
+F5,truemeds + true meds + trumeds,Lakshadweep,interest_index,,,False,True,F5_truemeds_subregion.csv,39
+F6,truemeds + true meds + trumeds,Tripura,share_pct,45.0,45%,False,False,F6_challengers_subregion.csv,4
+F6,truemeds + true meds + trumeds,Jammu and Kashmir,share_pct,54.0,54%,False,False,F6_challengers_subregion.csv,5
+F6,truemeds + true meds + trumeds,Odisha,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,6
+F6,truemeds + true meds + trumeds,Assam,share_pct,41.0,41%,False,False,F6_challengers_subregion.csv,7
+F6,truemeds + true meds + trumeds,Bihar,share_pct,42.0,42%,False,False,F6_challengers_subregion.csv,8
+F6,truemeds + true meds + trumeds,Maharashtra,share_pct,27.0,27%,False,False,F6_challengers_subregion.csv,9
+F6,truemeds + true meds + trumeds,West Bengal,share_pct,14.0,14%,False,False,F6_challengers_subregion.csv,10
+F6,truemeds + true meds + trumeds,Jharkhand,share_pct,41.0,41%,False,False,F6_challengers_subregion.csv,11
+F6,truemeds + true meds + trumeds,Delhi,share_pct,22.0,22%,False,False,F6_challengers_subregion.csv,12
+F6,truemeds + true meds + trumeds,Uttar Pradesh,share_pct,31.0,31%,False,False,F6_challengers_subregion.csv,13
+F6,truemeds + true meds + trumeds,Dadra and Nagar Haveli,share_pct,60.0,60%,False,False,F6_challengers_subregion.csv,14
+F6,truemeds + true meds + trumeds,Daman and Diu,share_pct,36.0,36%,False,False,F6_challengers_subregion.csv,15
+F6,truemeds + true meds + trumeds,Sikkim,share_pct,40.0,40%,False,False,F6_challengers_subregion.csv,16
+F6,truemeds + true meds + trumeds,Nagaland,share_pct,43.0,43%,False,False,F6_challengers_subregion.csv,17
+F6,truemeds + true meds + trumeds,Haryana,share_pct,28.0,28%,False,False,F6_challengers_subregion.csv,18
+F6,truemeds + true meds + trumeds,Goa,share_pct,35.0,35%,False,False,F6_challengers_subregion.csv,19
+F6,truemeds + true meds + trumeds,Meghalaya,share_pct,46.0,46%,False,False,F6_challengers_subregion.csv,20
+F6,truemeds + true meds + trumeds,Uttarakhand,share_pct,33.0,33%,False,False,F6_challengers_subregion.csv,21
+F6,truemeds + true meds + trumeds,Rajasthan,share_pct,33.0,33%,False,False,F6_challengers_subregion.csv,22
+F6,truemeds + true meds + trumeds,Mizoram,share_pct,55.0,55%,False,False,F6_challengers_subregion.csv,23
+F6,truemeds + true meds + trumeds,Himachal Pradesh,share_pct,39.0,39%,False,False,F6_challengers_subregion.csv,24
+F6,truemeds + true meds + trumeds,Madhya Pradesh,share_pct,37.0,37%,False,False,F6_challengers_subregion.csv,25
+F6,truemeds + true meds + trumeds,Chandigarh,share_pct,31.0,31%,False,False,F6_challengers_subregion.csv,26
+F6,truemeds + true meds + trumeds,Karnataka,share_pct,7.0,7%,False,False,F6_challengers_subregion.csv,27
+F6,truemeds + true meds + trumeds,Manipur,share_pct,38.0,38%,False,False,F6_challengers_subregion.csv,28
+F6,truemeds + true meds + trumeds,Chhattisgarh,share_pct,27.0,27%,False,False,F6_challengers_subregion.csv,29
+F6,truemeds + true meds + trumeds,Andaman and Nicobar Islands,share_pct,47.0,47%,False,False,F6_challengers_subregion.csv,30
+F6,truemeds + true meds + trumeds,Punjab,share_pct,31.0,31%,False,False,F6_challengers_subregion.csv,31
+F6,truemeds + true meds + trumeds,Arunachal Pradesh,share_pct,46.0,46%,False,False,F6_challengers_subregion.csv,32
+F6,truemeds + true meds + trumeds,Gujarat,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,33
+F6,truemeds + true meds + trumeds,Telangana,share_pct,2.0,2%,False,False,F6_challengers_subregion.csv,34
+F6,truemeds + true meds + trumeds,Andhra Pradesh,share_pct,6.0,6%,False,False,F6_challengers_subregion.csv,35
+F6,truemeds + true meds + trumeds,Puducherry,share_pct,10.0,10%,False,False,F6_challengers_subregion.csv,36
+F6,truemeds + true meds + trumeds,Tamil Nadu,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,37
+F6,truemeds + true meds + trumeds,Kerala,share_pct,21.0,21%,False,False,F6_challengers_subregion.csv,38
+F6,truemeds + true meds + trumeds,Lakshadweep,share_pct,,,False,True,F6_challengers_subregion.csv,39
+F6,flipkart health,Tripura,share_pct,37.0,37%,False,False,F6_challengers_subregion.csv,4
+F6,flipkart health,Jammu and Kashmir,share_pct,15.0,15%,False,False,F6_challengers_subregion.csv,5
+F6,flipkart health,Odisha,share_pct,14.0,14%,False,False,F6_challengers_subregion.csv,6
+F6,flipkart health,Assam,share_pct,38.0,38%,False,False,F6_challengers_subregion.csv,7
+F6,flipkart health,Bihar,share_pct,36.0,36%,False,False,F6_challengers_subregion.csv,8
+F6,flipkart health,Maharashtra,share_pct,8.0,8%,False,False,F6_challengers_subregion.csv,9
+F6,flipkart health,West Bengal,share_pct,26.0,26%,False,False,F6_challengers_subregion.csv,10
+F6,flipkart health,Jharkhand,share_pct,31.0,31%,False,False,F6_challengers_subregion.csv,11
+F6,flipkart health,Delhi,share_pct,11.0,11%,False,False,F6_challengers_subregion.csv,12
+F6,flipkart health,Uttar Pradesh,share_pct,21.0,21%,False,False,F6_challengers_subregion.csv,13
+F6,flipkart health,Dadra and Nagar Haveli,share_pct,,,False,True,F6_challengers_subregion.csv,14
+F6,flipkart health,Daman and Diu,share_pct,23.0,23%,False,False,F6_challengers_subregion.csv,15
+F6,flipkart health,Sikkim,share_pct,30.0,30%,False,False,F6_challengers_subregion.csv,16
+F6,flipkart health,Nagaland,share_pct,23.0,23%,False,False,F6_challengers_subregion.csv,17
+F6,flipkart health,Haryana,share_pct,14.0,14%,False,False,F6_challengers_subregion.csv,18
+F6,flipkart health,Goa,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,19
+F6,flipkart health,Meghalaya,share_pct,30.0,30%,False,False,F6_challengers_subregion.csv,20
+F6,flipkart health,Uttarakhand,share_pct,19.0,19%,False,False,F6_challengers_subregion.csv,21
+F6,flipkart health,Rajasthan,share_pct,14.0,14%,False,False,F6_challengers_subregion.csv,22
+F6,flipkart health,Mizoram,share_pct,26.0,26%,False,False,F6_challengers_subregion.csv,23
+F6,flipkart health,Himachal Pradesh,share_pct,22.0,22%,False,False,F6_challengers_subregion.csv,24
+F6,flipkart health,Madhya Pradesh,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,25
+F6,flipkart health,Chandigarh,share_pct,16.0,16%,False,False,F6_challengers_subregion.csv,26
+F6,flipkart health,Karnataka,share_pct,5.0,5%,False,False,F6_challengers_subregion.csv,27
+F6,flipkart health,Manipur,share_pct,29.0,29%,False,False,F6_challengers_subregion.csv,28
+F6,flipkart health,Chhattisgarh,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,29
+F6,flipkart health,Andaman and Nicobar Islands,share_pct,,,False,True,F6_challengers_subregion.csv,30
+F6,flipkart health,Punjab,share_pct,17.0,17%,False,False,F6_challengers_subregion.csv,31
+F6,flipkart health,Arunachal Pradesh,share_pct,25.0,25%,False,False,F6_challengers_subregion.csv,32
+F6,flipkart health,Gujarat,share_pct,10.0,10%,False,False,F6_challengers_subregion.csv,33
+F6,flipkart health,Telangana,share_pct,2.0,2%,False,False,F6_challengers_subregion.csv,34
+F6,flipkart health,Andhra Pradesh,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,35
+F6,flipkart health,Puducherry,share_pct,10.0,10%,False,False,F6_challengers_subregion.csv,36
+F6,flipkart health,Tamil Nadu,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,37
+F6,flipkart health,Kerala,share_pct,27.0,27%,False,False,F6_challengers_subregion.csv,38
+F6,flipkart health,Lakshadweep,share_pct,,,False,True,F6_challengers_subregion.csv,39
+F6,medplus,Tripura,share_pct,5.0,5%,False,False,F6_challengers_subregion.csv,4
+F6,medplus,Jammu and Kashmir,share_pct,9.0,9%,False,False,F6_challengers_subregion.csv,5
+F6,medplus,Odisha,share_pct,63.0,63%,False,False,F6_challengers_subregion.csv,6
+F6,medplus,Assam,share_pct,7.0,7%,False,False,F6_challengers_subregion.csv,7
+F6,medplus,Bihar,share_pct,7.0,7%,False,False,F6_challengers_subregion.csv,8
+F6,medplus,Maharashtra,share_pct,54.0,54%,False,False,F6_challengers_subregion.csv,9
+F6,medplus,West Bengal,share_pct,56.0,56%,False,False,F6_challengers_subregion.csv,10
+F6,medplus,Jharkhand,share_pct,13.0,13%,False,False,F6_challengers_subregion.csv,11
+F6,medplus,Delhi,share_pct,15.0,15%,False,False,F6_challengers_subregion.csv,12
+F6,medplus,Uttar Pradesh,share_pct,9.0,9%,False,False,F6_challengers_subregion.csv,13
+F6,medplus,Dadra and Nagar Haveli,share_pct,40.0,40%,False,False,F6_challengers_subregion.csv,14
+F6,medplus,Daman and Diu,share_pct,17.0,17%,False,False,F6_challengers_subregion.csv,15
+F6,medplus,Sikkim,share_pct,15.0,15%,False,False,F6_challengers_subregion.csv,16
+F6,medplus,Nagaland,share_pct,11.0,11%,False,False,F6_challengers_subregion.csv,17
+F6,medplus,Haryana,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,18
+F6,medplus,Goa,share_pct,28.0,28%,False,False,F6_challengers_subregion.csv,19
+F6,medplus,Meghalaya,share_pct,8.0,8%,False,False,F6_challengers_subregion.csv,20
+F6,medplus,Uttarakhand,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,21
+F6,medplus,Rajasthan,share_pct,33.0,33%,False,False,F6_challengers_subregion.csv,22
+F6,medplus,Mizoram,share_pct,,,False,True,F6_challengers_subregion.csv,23
+F6,medplus,Himachal Pradesh,share_pct,11.0,11%,False,False,F6_challengers_subregion.csv,24
+F6,medplus,Madhya Pradesh,share_pct,23.0,23%,False,False,F6_challengers_subregion.csv,25
+F6,medplus,Chandigarh,share_pct,22.0,22%,False,False,F6_challengers_subregion.csv,26
+F6,medplus,Karnataka,share_pct,85.0,85%,False,False,F6_challengers_subregion.csv,27
+F6,medplus,Manipur,share_pct,11.0,11%,False,False,F6_challengers_subregion.csv,28
+F6,medplus,Chhattisgarh,share_pct,39.0,39%,False,False,F6_challengers_subregion.csv,29
+F6,medplus,Andaman and Nicobar Islands,share_pct,53.0,53%,False,False,F6_challengers_subregion.csv,30
+F6,medplus,Punjab,share_pct,20.0,20%,False,False,F6_challengers_subregion.csv,31
+F6,medplus,Arunachal Pradesh,share_pct,,,False,True,F6_challengers_subregion.csv,32
+F6,medplus,Gujarat,share_pct,63.0,63%,False,False,F6_challengers_subregion.csv,33
+F6,medplus,Telangana,share_pct,95.0,95%,False,False,F6_challengers_subregion.csv,34
+F6,medplus,Andhra Pradesh,share_pct,88.0,88%,False,False,F6_challengers_subregion.csv,35
+F6,medplus,Puducherry,share_pct,74.0,74%,False,False,F6_challengers_subregion.csv,36
+F6,medplus,Tamil Nadu,share_pct,92.0,92%,False,False,F6_challengers_subregion.csv,37
+F6,medplus,Kerala,share_pct,39.0,39%,False,False,F6_challengers_subregion.csv,38
+F6,medplus,Lakshadweep,share_pct,,,False,True,F6_challengers_subregion.csv,39
+F6,zeelab,Tripura,share_pct,10.0,10%,False,False,F6_challengers_subregion.csv,4
+F6,zeelab,Jammu and Kashmir,share_pct,17.0,17%,False,False,F6_challengers_subregion.csv,5
+F6,zeelab,Odisha,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,6
+F6,zeelab,Assam,share_pct,9.0,9%,False,False,F6_challengers_subregion.csv,7
+F6,zeelab,Bihar,share_pct,12.0,12%,False,False,F6_challengers_subregion.csv,8
+F6,zeelab,Maharashtra,share_pct,10.0,10%,False,False,F6_challengers_subregion.csv,9
+F6,zeelab,West Bengal,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,10
+F6,zeelab,Jharkhand,share_pct,12.0,12%,False,False,F6_challengers_subregion.csv,11
+F6,zeelab,Delhi,share_pct,50.0,50%,False,False,F6_challengers_subregion.csv,12
+F6,zeelab,Uttar Pradesh,share_pct,36.0,36%,False,False,F6_challengers_subregion.csv,13
+F6,zeelab,Dadra and Nagar Haveli,share_pct,,,False,True,F6_challengers_subregion.csv,14
+F6,zeelab,Daman and Diu,share_pct,24.0,24%,False,False,F6_challengers_subregion.csv,15
+F6,zeelab,Sikkim,share_pct,15.0,15%,False,False,F6_challengers_subregion.csv,16
+F6,zeelab,Nagaland,share_pct,14.0,14%,False,False,F6_challengers_subregion.csv,17
+F6,zeelab,Haryana,share_pct,36.0,36%,False,False,F6_challengers_subregion.csv,18
+F6,zeelab,Goa,share_pct,13.0,13%,False,False,F6_challengers_subregion.csv,19
+F6,zeelab,Meghalaya,share_pct,12.0,12%,False,False,F6_challengers_subregion.csv,20
+F6,zeelab,Uttarakhand,share_pct,25.0,25%,False,False,F6_challengers_subregion.csv,21
+F6,zeelab,Rajasthan,share_pct,17.0,17%,False,False,F6_challengers_subregion.csv,22
+F6,zeelab,Mizoram,share_pct,19.0,19%,False,False,F6_challengers_subregion.csv,23
+F6,zeelab,Himachal Pradesh,share_pct,22.0,22%,False,False,F6_challengers_subregion.csv,24
+F6,zeelab,Madhya Pradesh,share_pct,18.0,18%,False,False,F6_challengers_subregion.csv,25
+F6,zeelab,Chandigarh,share_pct,26.0,26%,False,False,F6_challengers_subregion.csv,26
+F6,zeelab,Karnataka,share_pct,2.0,2%,False,False,F6_challengers_subregion.csv,27
+F6,zeelab,Manipur,share_pct,15.0,15%,False,False,F6_challengers_subregion.csv,28
+F6,zeelab,Chhattisgarh,share_pct,12.0,12%,False,False,F6_challengers_subregion.csv,29
+F6,zeelab,Andaman and Nicobar Islands,share_pct,,,False,True,F6_challengers_subregion.csv,30
+F6,zeelab,Punjab,share_pct,26.0,26%,False,False,F6_challengers_subregion.csv,31
+F6,zeelab,Arunachal Pradesh,share_pct,29.0,29%,False,False,F6_challengers_subregion.csv,32
+F6,zeelab,Gujarat,share_pct,7.0,7%,False,False,F6_challengers_subregion.csv,33
+F6,zeelab,Telangana,share_pct,1.0,1%,False,False,F6_challengers_subregion.csv,34
+F6,zeelab,Andhra Pradesh,share_pct,2.0,2%,False,False,F6_challengers_subregion.csv,35
+F6,zeelab,Puducherry,share_pct,6.0,6%,False,False,F6_challengers_subregion.csv,36
+F6,zeelab,Tamil Nadu,share_pct,1.0,1%,False,False,F6_challengers_subregion.csv,37
+F6,zeelab,Kerala,share_pct,10.0,10%,False,False,F6_challengers_subregion.csv,38
+F6,zeelab,Lakshadweep,share_pct,,,False,True,F6_challengers_subregion.csv,39
+F6,platinum rx + platinumrx,Tripura,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,4
+F6,platinum rx + platinumrx,Jammu and Kashmir,share_pct,5.0,5%,False,False,F6_challengers_subregion.csv,5
+F6,platinum rx + platinumrx,Odisha,share_pct,1.0,1%,False,False,F6_challengers_subregion.csv,6
+F6,platinum rx + platinumrx,Assam,share_pct,5.0,5%,False,False,F6_challengers_subregion.csv,7
+F6,platinum rx + platinumrx,Bihar,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,8
+F6,platinum rx + platinumrx,Maharashtra,share_pct,1.0,1%,False,False,F6_challengers_subregion.csv,9
+F6,platinum rx + platinumrx,West Bengal,share_pct,1.0,1%,False,False,F6_challengers_subregion.csv,10
+F6,platinum rx + platinumrx,Jharkhand,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,11
+F6,platinum rx + platinumrx,Delhi,share_pct,2.0,2%,False,False,F6_challengers_subregion.csv,12
+F6,platinum rx + platinumrx,Uttar Pradesh,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,13
+F6,platinum rx + platinumrx,Dadra and Nagar Haveli,share_pct,,,False,True,F6_challengers_subregion.csv,14
+F6,platinum rx + platinumrx,Daman and Diu,share_pct,,,False,True,F6_challengers_subregion.csv,15
+F6,platinum rx + platinumrx,Sikkim,share_pct,,,False,True,F6_challengers_subregion.csv,16
+F6,platinum rx + platinumrx,Nagaland,share_pct,9.0,9%,False,False,F6_challengers_subregion.csv,17
+F6,platinum rx + platinumrx,Haryana,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,18
+F6,platinum rx + platinumrx,Goa,share_pct,6.0,6%,False,False,F6_challengers_subregion.csv,19
+F6,platinum rx + platinumrx,Meghalaya,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,20
+F6,platinum rx + platinumrx,Uttarakhand,share_pct,5.0,5%,False,False,F6_challengers_subregion.csv,21
+F6,platinum rx + platinumrx,Rajasthan,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,22
+F6,platinum rx + platinumrx,Mizoram,share_pct,,,False,True,F6_challengers_subregion.csv,23
+F6,platinum rx + platinumrx,Himachal Pradesh,share_pct,6.0,6%,False,False,F6_challengers_subregion.csv,24
+F6,platinum rx + platinumrx,Madhya Pradesh,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,25
+F6,platinum rx + platinumrx,Chandigarh,share_pct,5.0,5%,False,False,F6_challengers_subregion.csv,26
+F6,platinum rx + platinumrx,Karnataka,share_pct,1.0,1%,False,False,F6_challengers_subregion.csv,27
+F6,platinum rx + platinumrx,Manipur,share_pct,7.0,7%,False,False,F6_challengers_subregion.csv,28
+F6,platinum rx + platinumrx,Chhattisgarh,share_pct,4.0,4%,False,False,F6_challengers_subregion.csv,29
+F6,platinum rx + platinumrx,Andaman and Nicobar Islands,share_pct,,,False,True,F6_challengers_subregion.csv,30
+F6,platinum rx + platinumrx,Punjab,share_pct,6.0,6%,False,False,F6_challengers_subregion.csv,31
+F6,platinum rx + platinumrx,Arunachal Pradesh,share_pct,,,False,True,F6_challengers_subregion.csv,32
+F6,platinum rx + platinumrx,Gujarat,share_pct,2.0,2%,False,False,F6_challengers_subregion.csv,33
+F6,platinum rx + platinumrx,Telangana,share_pct,0.5,<1%,True,False,F6_challengers_subregion.csv,34
+F6,platinum rx + platinumrx,Andhra Pradesh,share_pct,0.5,<1%,True,False,F6_challengers_subregion.csv,35
+F6,platinum rx + platinumrx,Puducherry,share_pct,,,False,True,F6_challengers_subregion.csv,36
+F6,platinum rx + platinumrx,Tamil Nadu,share_pct,0.5,<1%,True,False,F6_challengers_subregion.csv,37
+F6,platinum rx + platinumrx,Kerala,share_pct,3.0,3%,False,False,F6_challengers_subregion.csv,38
+F6,platinum rx + platinumrx,Lakshadweep,share_pct,100.0,100%,False,False,F6_challengers_subregion.csv,39
+F7,truemeds + true meds + trumeds,Tripura,share_pct,50.0,50%,False,False,F7_challengers_subregion.csv,4
+F7,truemeds + true meds + trumeds,Jammu and Kashmir,share_pct,63.0,63%,False,False,F7_challengers_subregion.csv,5
+F7,truemeds + true meds + trumeds,Odisha,share_pct,49.0,49%,False,False,F7_challengers_subregion.csv,6
+F7,truemeds + true meds + trumeds,Assam,share_pct,47.0,47%,False,False,F7_challengers_subregion.csv,7
+F7,truemeds + true meds + trumeds,Bihar,share_pct,47.0,47%,False,False,F7_challengers_subregion.csv,8
+F7,truemeds + true meds + trumeds,Maharashtra,share_pct,60.0,60%,False,False,F7_challengers_subregion.csv,9
+F7,truemeds + true meds + trumeds,West Bengal,share_pct,33.0,33%,False,False,F7_challengers_subregion.csv,10
+F7,truemeds + true meds + trumeds,Jharkhand,share_pct,48.0,48%,False,False,F7_challengers_subregion.csv,11
+F7,truemeds + true meds + trumeds,Delhi,share_pct,26.0,26%,False,False,F7_challengers_subregion.csv,12
+F7,truemeds + true meds + trumeds,Uttar Pradesh,share_pct,35.0,35%,False,False,F7_challengers_subregion.csv,13
+F7,truemeds + true meds + trumeds,Dadra and Nagar Haveli,share_pct,100.0,100%,False,False,F7_challengers_subregion.csv,14
+F7,truemeds + true meds + trumeds,Daman and Diu,share_pct,44.0,44%,False,False,F7_challengers_subregion.csv,15
+F7,truemeds + true meds + trumeds,Sikkim,share_pct,48.0,48%,False,False,F7_challengers_subregion.csv,16
+F7,truemeds + true meds + trumeds,Nagaland,share_pct,54.0,54%,False,False,F7_challengers_subregion.csv,17
+F7,truemeds + true meds + trumeds,Haryana,share_pct,36.0,36%,False,False,F7_challengers_subregion.csv,18
+F7,truemeds + true meds + trumeds,Goa,share_pct,53.0,53%,False,False,F7_challengers_subregion.csv,19
+F7,truemeds + true meds + trumeds,Meghalaya,share_pct,52.0,52%,False,False,F7_challengers_subregion.csv,20
+F7,truemeds + true meds + trumeds,Uttarakhand,share_pct,43.0,43%,False,False,F7_challengers_subregion.csv,21
+F7,truemeds + true meds + trumeds,Rajasthan,share_pct,52.0,52%,False,False,F7_challengers_subregion.csv,22
+F7,truemeds + true meds + trumeds,Mizoram,share_pct,55.0,55%,False,False,F7_challengers_subregion.csv,23
+F7,truemeds + true meds + trumeds,Himachal Pradesh,share_pct,47.0,47%,False,False,F7_challengers_subregion.csv,24
+F7,truemeds + true meds + trumeds,Madhya Pradesh,share_pct,50.0,50%,False,False,F7_challengers_subregion.csv,25
+F7,truemeds + true meds + trumeds,Chandigarh,share_pct,43.0,43%,False,False,F7_challengers_subregion.csv,26
+F7,truemeds + true meds + trumeds,Karnataka,share_pct,51.0,51%,False,False,F7_challengers_subregion.csv,27
+F7,truemeds + true meds + trumeds,Manipur,share_pct,46.0,46%,False,False,F7_challengers_subregion.csv,28
+F7,truemeds + true meds + trumeds,Chhattisgarh,share_pct,48.0,48%,False,False,F7_challengers_subregion.csv,29
+F7,truemeds + true meds + trumeds,Andaman and Nicobar Islands,share_pct,100.0,100%,False,False,F7_challengers_subregion.csv,30
+F7,truemeds + true meds + trumeds,Punjab,share_pct,41.0,41%,False,False,F7_challengers_subregion.csv,31
+F7,truemeds + true meds + trumeds,Arunachal Pradesh,share_pct,46.0,46%,False,False,F7_challengers_subregion.csv,32
+F7,truemeds + true meds + trumeds,Gujarat,share_pct,51.0,51%,False,False,F7_challengers_subregion.csv,33
+F7,truemeds + true meds + trumeds,Telangana,share_pct,45.0,45%,False,False,F7_challengers_subregion.csv,34
+F7,truemeds + true meds + trumeds,Andhra Pradesh,share_pct,45.0,45%,False,False,F7_challengers_subregion.csv,35
+F7,truemeds + true meds + trumeds,Puducherry,share_pct,38.0,38%,False,False,F7_challengers_subregion.csv,36
+F7,truemeds + true meds + trumeds,Tamil Nadu,share_pct,43.0,43%,False,False,F7_challengers_subregion.csv,37
+F7,truemeds + true meds + trumeds,Kerala,share_pct,36.0,36%,False,False,F7_challengers_subregion.csv,38
+F7,truemeds + true meds + trumeds,Lakshadweep,share_pct,,,False,True,F7_challengers_subregion.csv,39
+F7,flipkart health,Tripura,share_pct,40.0,40%,False,False,F7_challengers_subregion.csv,4
+F7,flipkart health,Jammu and Kashmir,share_pct,17.0,17%,False,False,F7_challengers_subregion.csv,5
+F7,flipkart health,Odisha,share_pct,40.0,40%,False,False,F7_challengers_subregion.csv,6
+F7,flipkart health,Assam,share_pct,42.0,42%,False,False,F7_challengers_subregion.csv,7
+F7,flipkart health,Bihar,share_pct,40.0,40%,False,False,F7_challengers_subregion.csv,8
+F7,flipkart health,Maharashtra,share_pct,17.0,17%,False,False,F7_challengers_subregion.csv,9
+F7,flipkart health,West Bengal,share_pct,59.0,59%,False,False,F7_challengers_subregion.csv,10
+F7,flipkart health,Jharkhand,share_pct,37.0,37%,False,False,F7_challengers_subregion.csv,11
+F7,flipkart health,Delhi,share_pct,13.0,13%,False,False,F7_challengers_subregion.csv,12
+F7,flipkart health,Uttar Pradesh,share_pct,24.0,24%,False,False,F7_challengers_subregion.csv,13
+F7,flipkart health,Dadra and Nagar Haveli,share_pct,,,False,True,F7_challengers_subregion.csv,14
+F7,flipkart health,Daman and Diu,share_pct,28.0,28%,False,False,F7_challengers_subregion.csv,15
+F7,flipkart health,Sikkim,share_pct,35.0,35%,False,False,F7_challengers_subregion.csv,16
+F7,flipkart health,Nagaland,share_pct,29.0,29%,False,False,F7_challengers_subregion.csv,17
+F7,flipkart health,Haryana,share_pct,18.0,18%,False,False,F7_challengers_subregion.csv,18
+F7,flipkart health,Goa,share_pct,28.0,28%,False,False,F7_challengers_subregion.csv,19
+F7,flipkart health,Meghalaya,share_pct,34.0,34%,False,False,F7_challengers_subregion.csv,20
+F7,flipkart health,Uttarakhand,share_pct,25.0,25%,False,False,F7_challengers_subregion.csv,21
+F7,flipkart health,Rajasthan,share_pct,22.0,22%,False,False,F7_challengers_subregion.csv,22
+F7,flipkart health,Mizoram,share_pct,26.0,26%,False,False,F7_challengers_subregion.csv,23
+F7,flipkart health,Himachal Pradesh,share_pct,26.0,26%,False,False,F7_challengers_subregion.csv,24
+F7,flipkart health,Madhya Pradesh,share_pct,25.0,25%,False,False,F7_challengers_subregion.csv,25
+F7,flipkart health,Chandigarh,share_pct,22.0,22%,False,False,F7_challengers_subregion.csv,26
+F7,flipkart health,Karnataka,share_pct,34.0,34%,False,False,F7_challengers_subregion.csv,27
+F7,flipkart health,Manipur,share_pct,36.0,36%,False,False,F7_challengers_subregion.csv,28
+F7,flipkart health,Chhattisgarh,share_pct,31.0,31%,False,False,F7_challengers_subregion.csv,29
+F7,flipkart health,Andaman and Nicobar Islands,share_pct,,,False,True,F7_challengers_subregion.csv,30
+F7,flipkart health,Punjab,share_pct,24.0,24%,False,False,F7_challengers_subregion.csv,31
+F7,flipkart health,Arunachal Pradesh,share_pct,25.0,25%,False,False,F7_challengers_subregion.csv,32
+F7,flipkart health,Gujarat,share_pct,29.0,29%,False,False,F7_challengers_subregion.csv,33
+F7,flipkart health,Telangana,share_pct,35.0,35%,False,False,F7_challengers_subregion.csv,34
+F7,flipkart health,Andhra Pradesh,share_pct,37.0,37%,False,False,F7_challengers_subregion.csv,35
+F7,flipkart health,Puducherry,share_pct,39.0,39%,False,False,F7_challengers_subregion.csv,36
+F7,flipkart health,Tamil Nadu,share_pct,40.0,40%,False,False,F7_challengers_subregion.csv,37
+F7,flipkart health,Kerala,share_pct,47.0,47%,False,False,F7_challengers_subregion.csv,38
+F7,flipkart health,Lakshadweep,share_pct,,,False,True,F7_challengers_subregion.csv,39
+F7,zeelab,Tripura,share_pct,10.0,10%,False,False,F7_challengers_subregion.csv,4
+F7,zeelab,Jammu and Kashmir,share_pct,20.0,20%,False,False,F7_challengers_subregion.csv,5
+F7,zeelab,Odisha,share_pct,11.0,11%,False,False,F7_challengers_subregion.csv,6
+F7,zeelab,Assam,share_pct,11.0,11%,False,False,F7_challengers_subregion.csv,7
+F7,zeelab,Bihar,share_pct,13.0,13%,False,False,F7_challengers_subregion.csv,8
+F7,zeelab,Maharashtra,share_pct,23.0,23%,False,False,F7_challengers_subregion.csv,9
+F7,zeelab,West Bengal,share_pct,8.0,8%,False,False,F7_challengers_subregion.csv,10
+F7,zeelab,Jharkhand,share_pct,15.0,15%,False,False,F7_challengers_subregion.csv,11
+F7,zeelab,Delhi,share_pct,61.0,61%,False,False,F7_challengers_subregion.csv,12
+F7,zeelab,Uttar Pradesh,share_pct,41.0,41%,False,False,F7_challengers_subregion.csv,13
+F7,zeelab,Dadra and Nagar Haveli,share_pct,,,False,True,F7_challengers_subregion.csv,14
+F7,zeelab,Daman and Diu,share_pct,28.0,28%,False,False,F7_challengers_subregion.csv,15
+F7,zeelab,Sikkim,share_pct,17.0,17%,False,False,F7_challengers_subregion.csv,16
+F7,zeelab,Nagaland,share_pct,17.0,17%,False,False,F7_challengers_subregion.csv,17
+F7,zeelab,Haryana,share_pct,46.0,46%,False,False,F7_challengers_subregion.csv,18
+F7,zeelab,Goa,share_pct,19.0,19%,False,False,F7_challengers_subregion.csv,19
+F7,zeelab,Meghalaya,share_pct,14.0,14%,False,False,F7_challengers_subregion.csv,20
+F7,zeelab,Uttarakhand,share_pct,32.0,32%,False,False,F7_challengers_subregion.csv,21
+F7,zeelab,Rajasthan,share_pct,26.0,26%,False,False,F7_challengers_subregion.csv,22
+F7,zeelab,Mizoram,share_pct,19.0,19%,False,False,F7_challengers_subregion.csv,23
+F7,zeelab,Himachal Pradesh,share_pct,27.0,27%,False,False,F7_challengers_subregion.csv,24
+F7,zeelab,Madhya Pradesh,share_pct,25.0,25%,False,False,F7_challengers_subregion.csv,25
+F7,zeelab,Chandigarh,share_pct,35.0,35%,False,False,F7_challengers_subregion.csv,26
+F7,zeelab,Karnataka,share_pct,15.0,15%,False,False,F7_challengers_subregion.csv,27
+F7,zeelab,Manipur,share_pct,18.0,18%,False,False,F7_challengers_subregion.csv,28
+F7,zeelab,Chhattisgarh,share_pct,21.0,21%,False,False,F7_challengers_subregion.csv,29
+F7,zeelab,Andaman and Nicobar Islands,share_pct,,,False,True,F7_challengers_subregion.csv,30
+F7,zeelab,Punjab,share_pct,35.0,35%,False,False,F7_challengers_subregion.csv,31
+F7,zeelab,Arunachal Pradesh,share_pct,29.0,29%,False,False,F7_challengers_subregion.csv,32
+F7,zeelab,Gujarat,share_pct,20.0,20%,False,False,F7_challengers_subregion.csv,33
+F7,zeelab,Telangana,share_pct,20.0,20%,False,False,F7_challengers_subregion.csv,34
+F7,zeelab,Andhra Pradesh,share_pct,18.0,18%,False,False,F7_challengers_subregion.csv,35
+F7,zeelab,Puducherry,share_pct,23.0,23%,False,False,F7_challengers_subregion.csv,36
+F7,zeelab,Tamil Nadu,share_pct,17.0,17%,False,False,F7_challengers_subregion.csv,37
+F7,zeelab,Kerala,share_pct,17.0,17%,False,False,F7_challengers_subregion.csv,38
+F7,zeelab,Lakshadweep,share_pct,,,False,True,F7_challengers_subregion.csv,39

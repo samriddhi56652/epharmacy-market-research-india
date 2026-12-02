@@ -1,0 +1,121 @@
+query_id,label,term_group,year,weeks,avg_interest,avg_ex_omicron,yoy_pct,yoy_pct_ex_omicron
+F1,Truemeds,brand,2021,10,1.7,1.75,,
+F1,Netmeds,brand,2021,10,30.9,31.0,,
+F1,Tata 1mg,brand,2021,10,79.7,79.87,,
+F1,PharmEasy,brand,2021,10,48.7,48.63,,
+F1,Apollo 24|7,brand,2021,10,43.7,42.75,,
+F1,Apollo 24|7,brand,2022,52,54.17,53.63,,
+F1,Truemeds,brand,2022,52,4.04,4.44,,
+F1,Tata 1mg,brand,2022,52,86.23,84.7,,
+F1,PharmEasy,brand,2022,52,45.04,42.3,,
+F1,Netmeds,brand,2022,52,41.4,42.12,,
+F1,Netmeds,brand,2023,53,29.17,29.17,-29.5,-30.7
+F1,Tata 1mg,brand,2023,53,82.51,82.51,-4.3,-2.6
+F1,Apollo 24|7,brand,2023,53,59.64,59.64,10.1,11.2
+F1,PharmEasy,brand,2023,53,23.25,23.25,-48.4,-45.0
+F1,Truemeds,brand,2023,53,7.85,7.85,94.3,76.8
+F1,Apollo 24|7,brand,2024,52,64.08,64.08,7.4,7.4
+F1,PharmEasy,brand,2024,52,19.12,19.12,-17.8,-17.8
+F1,Netmeds,brand,2024,52,21.63,21.63,-25.8,-25.8
+F1,Truemeds,brand,2024,52,12.31,12.31,56.8,56.8
+F1,Tata 1mg,brand,2024,52,81.96,81.96,-0.7,-0.7
+F1,Netmeds,brand,2025,52,13.42,13.42,-38.0,-38.0
+F1,Truemeds,brand,2025,52,12.56,12.56,2.0,2.0
+F1,Apollo 24|7,brand,2025,52,58.38,58.38,-8.9,-8.9
+F1,PharmEasy,brand,2025,52,16.67,16.67,-12.8,-12.8
+F1,Tata 1mg,brand,2025,52,82.04,82.04,0.1,0.1
+F1,Apollo 24|7,brand,2026,42,54.74,54.74,,
+F1,Truemeds,brand,2026,42,11.9,11.9,,
+F1,PharmEasy,brand,2026,42,15.31,15.31,,
+F1,Tata 1mg,brand,2026,42,77.29,77.29,,
+F1,Netmeds,brand,2026,42,11.74,11.74,,
+F5,Truemeds,brand_solo,2021,10,10.5,10.75,,
+F5,Truemeds,brand_solo,2022,52,25.29,27.58,,
+F5,Truemeds,brand_solo,2023,53,47.64,47.64,88.4,72.7
+F5,Truemeds,brand_solo,2024,52,75.35,75.35,58.2,58.2
+F5,Truemeds,brand_solo,2025,52,76.9,76.9,2.1,2.1
+F5,Truemeds,brand_solo,2026,42,72.88,72.88,,
+F7,Truemeds,challenger,2021,10,9.0,9.37,,
+F7,Zeelab,challenger,2021,10,8.3,8.38,,
+F7,Flipkart Health+,challenger,2021,10,8.7,9.25,,
+F7,Flipkart Health+,challenger,2022,52,35.67,40.88,,
+F7,Truemeds,challenger,2022,52,21.6,23.56,,
+F7,Zeelab,challenger,2022,52,10.4,10.65,,
+F7,Truemeds,challenger,2023,53,40.53,40.53,87.6,72.0
+F7,Zeelab,challenger,2023,53,17.98,17.98,72.9,68.8
+F7,Flipkart Health+,challenger,2023,53,51.89,51.89,45.5,26.9
+F7,Flipkart Health+,challenger,2024,52,36.08,36.08,-30.5,-30.5
+F7,Zeelab,challenger,2024,52,27.21,27.21,51.3,51.3
+F7,Truemeds,challenger,2024,52,64.15,64.15,58.3,58.3
+F7,Flipkart Health+,challenger,2025,52,17.87,17.87,-50.5,-50.5
+F7,Truemeds,challenger,2025,52,65.48,65.48,2.1,2.1
+F7,Zeelab,challenger,2025,52,40.13,40.13,47.5,47.5
+F7,Truemeds,challenger,2026,42,62.12,62.12,,
+F7,Zeelab,challenger,2026,42,77.62,77.62,,
+F7,Flipkart Health+,challenger,2026,42,16.83,16.83,,
+F2,online pharmacy,demand,2021,10,12.7,12.25,,
+F2,jan aushadhi,demand,2021,10,17.3,17.5,,
+F2,online medicine,demand,2021,10,29.0,28.63,,
+F2,generic medicine,demand,2021,10,13.1,13.25,,
+F2,medicine delivery,demand,2021,10,13.5,13.38,,
+F2,online medicine,demand,2022,52,34.69,33.67,,
+F2,online pharmacy,demand,2022,52,14.25,13.84,,
+F2,medicine delivery,demand,2022,52,17.79,17.42,,
+F2,generic medicine,demand,2022,52,13.04,12.74,,
+F2,jan aushadhi,demand,2022,52,19.58,19.72,,
+F2,online medicine,demand,2023,53,32.08,32.08,-7.5,-4.7
+F2,jan aushadhi,demand,2023,53,27.62,27.62,41.1,40.1
+F2,online pharmacy,demand,2023,53,12.68,12.68,-11.0,-8.4
+F2,generic medicine,demand,2023,53,14.58,14.58,11.8,14.4
+F2,medicine delivery,demand,2023,53,18.06,18.06,1.5,3.7
+F2,generic medicine,demand,2024,52,11.63,11.63,-20.2,-20.2
+F2,online medicine,demand,2024,52,28.71,28.71,-10.5,-10.5
+F2,medicine delivery,demand,2024,52,18.71,18.71,3.6,3.6
+F2,online pharmacy,demand,2024,52,11.13,11.13,-12.2,-12.2
+F2,jan aushadhi,demand,2024,52,29.5,29.5,6.8,6.8
+F2,generic medicine,demand,2025,52,12.35,12.35,6.2,6.2
+F2,online medicine,demand,2025,52,31.56,31.56,9.9,9.9
+F2,medicine delivery,demand,2025,52,21.94,21.94,17.3,17.3
+F2,online pharmacy,demand,2025,52,12.83,12.83,15.3,15.3
+F2,jan aushadhi,demand,2025,52,37.42,37.42,26.8,26.8
+F2,jan aushadhi,demand,2026,42,53.6,53.6,,
+F2,online medicine,demand,2026,42,30.14,30.14,,
+F2,generic medicine,demand,2026,42,10.98,10.98,,
+F2,medicine delivery,demand,2026,42,20.36,20.36,,
+F2,online pharmacy,demand,2026,42,12.29,12.29,,
+F3,loose motion,illness,2021,10,9.8,9.75,,
+F3,malaria,illness,2021,10,9.8,10.38,,
+F3,cough,illness,2021,10,47.6,47.0,,
+F3,dengue,illness,2021,10,36.4,42.5,,
+F3,cough,illness,2022,52,52.38,49.93,,
+F3,dengue,illness,2022,52,22.71,25.35,,
+F3,loose motion,illness,2022,52,12.29,12.65,,
+F3,malaria,illness,2022,52,11.77,11.72,,
+F3,malaria,illness,2023,53,10.74,10.74,-8.8,-8.4
+F3,loose motion,illness,2023,53,13.19,13.19,7.3,4.3
+F3,dengue,illness,2023,53,28.43,28.43,25.2,12.1
+F3,cough,illness,2023,53,54.49,54.49,4.0,9.1
+F3,loose motion,illness,2024,52,12.12,12.12,-8.1,-8.1
+F3,dengue,illness,2024,52,22.96,22.96,-19.2,-19.2
+F3,malaria,illness,2024,52,9.75,9.75,-9.2,-9.2
+F3,cough,illness,2024,52,43.92,43.92,-19.4,-19.4
+F3,dengue,illness,2025,52,10.67,10.67,-53.5,-53.5
+F3,cough,illness,2025,52,47.94,47.94,9.2,9.2
+F3,malaria,illness,2025,52,8.75,8.75,-10.3,-10.3
+F3,loose motion,illness,2025,52,12.31,12.31,1.6,1.6
+F3,dengue,illness,2026,42,10.95,10.95,,
+F3,loose motion,illness,2026,42,12.55,12.55,,
+F3,malaria,illness,2026,42,7.79,7.79,,
+F3,cough,illness,2026,42,42.43,42.43,,
+F4,medicine substitute,intent,2021,10,35.6,33.88,,
+F4,medicine discount,intent,2021,10,35.4,38.0,,
+F4,medicine substitute,intent,2022,52,43.6,42.35,,
+F4,medicine discount,intent,2022,52,42.69,43.0,,
+F4,medicine discount,intent,2023,53,39.32,39.32,-7.9,-8.6
+F4,medicine substitute,intent,2023,53,44.64,44.64,2.4,5.4
+F4,medicine discount,intent,2024,52,35.54,35.54,-9.6,-9.6
+F4,medicine substitute,intent,2024,52,40.27,40.27,-9.8,-9.8
+F4,medicine discount,intent,2025,52,43.63,43.63,22.8,22.8
+F4,medicine substitute,intent,2025,52,43.25,43.25,7.4,7.4
+F4,medicine substitute,intent,2026,42,44.17,44.17,,
+F4,medicine discount,intent,2026,42,51.17,51.17,,

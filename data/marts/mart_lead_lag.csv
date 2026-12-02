@@ -1,0 +1,253 @@
+illness,demand_term,lag_weeks,correlation,weeks,is_best_lag
+cough,medicine substitute,0,0.023,209,True
+cough,medicine delivery,0,0.464,209,True
+cough,generic medicine,0,0.183,209,True
+cough,online pharmacy,0,0.133,209,True
+cough,jan aushadhi,0,0.019,209,False
+cough,medicine discount,0,0.249,209,True
+cough,online medicine,0,0.251,209,True
+cough,medicine delivery,1,0.415,208,False
+cough,medicine discount,1,0.224,208,False
+cough,medicine substitute,1,0.008,208,False
+cough,online pharmacy,1,0.101,208,False
+cough,jan aushadhi,1,0.056,208,False
+cough,generic medicine,1,0.124,208,False
+cough,online medicine,1,0.218,208,False
+cough,online medicine,2,0.164,207,False
+cough,online pharmacy,2,0.066,207,False
+cough,generic medicine,2,0.059,207,False
+cough,medicine substitute,2,0.002,207,False
+cough,jan aushadhi,2,0.07,207,False
+cough,medicine discount,2,0.209,207,False
+cough,medicine delivery,2,0.355,207,False
+cough,online medicine,3,0.131,206,False
+cough,medicine delivery,3,0.286,206,False
+cough,jan aushadhi,3,0.071,206,True
+cough,medicine substitute,3,-0.022,206,False
+cough,online pharmacy,3,0.04,206,False
+cough,generic medicine,3,0.014,206,False
+cough,medicine discount,3,0.208,206,False
+cough,medicine discount,4,0.199,205,False
+cough,medicine delivery,4,0.208,205,False
+cough,medicine substitute,4,-0.011,205,False
+cough,online medicine,4,0.076,205,False
+cough,online pharmacy,4,0.011,205,False
+cough,generic medicine,4,-0.051,205,False
+cough,jan aushadhi,4,0.05,205,False
+cough,medicine delivery,5,0.15,204,False
+cough,online pharmacy,5,-0.006,204,False
+cough,medicine discount,5,0.199,204,False
+cough,medicine substitute,5,-0.033,204,False
+cough,jan aushadhi,5,0.025,204,False
+cough,generic medicine,5,-0.132,204,False
+cough,online medicine,5,0.023,204,False
+cough,jan aushadhi,6,0.034,203,False
+cough,medicine substitute,6,-0.09,203,False
+cough,online pharmacy,6,-0.014,203,False
+cough,medicine delivery,6,0.086,203,False
+cough,online medicine,6,0.004,203,False
+cough,generic medicine,6,-0.198,203,False
+cough,medicine discount,6,0.186,203,False
+cough,online pharmacy,7,0.02,202,False
+cough,medicine delivery,7,0.024,202,False
+cough,jan aushadhi,7,0.053,202,False
+cough,medicine substitute,7,-0.1,202,False
+cough,medicine discount,7,0.21,202,False
+cough,online medicine,7,0.0,202,False
+cough,generic medicine,7,-0.257,202,False
+cough,generic medicine,8,-0.321,201,False
+cough,jan aushadhi,8,0.061,201,False
+cough,medicine delivery,8,-0.034,201,False
+cough,online medicine,8,0.006,201,False
+cough,online pharmacy,8,0.061,201,False
+cough,medicine discount,8,0.209,201,False
+cough,medicine substitute,8,-0.096,201,False
+dengue,online medicine,0,0.123,209,True
+dengue,medicine substitute,0,0.035,209,True
+dengue,medicine delivery,0,0.148,209,True
+dengue,jan aushadhi,0,-0.209,209,False
+dengue,medicine discount,0,-0.035,209,False
+dengue,online pharmacy,0,-0.035,209,True
+dengue,generic medicine,0,0.407,209,True
+dengue,online medicine,1,0.1,208,False
+dengue,medicine discount,1,-0.039,208,False
+dengue,generic medicine,1,0.347,208,False
+dengue,medicine delivery,1,0.119,208,False
+dengue,jan aushadhi,1,-0.221,208,False
+dengue,medicine substitute,1,0.022,208,False
+dengue,online pharmacy,1,-0.053,208,False
+dengue,medicine discount,2,-0.036,207,False
+dengue,online medicine,2,0.088,207,False
+dengue,medicine substitute,2,0.021,207,False
+dengue,jan aushadhi,2,-0.222,207,False
+dengue,generic medicine,2,0.288,207,False
+dengue,online pharmacy,2,-0.061,207,False
+dengue,medicine delivery,2,0.1,207,False
+dengue,generic medicine,3,0.226,206,False
+dengue,online pharmacy,3,-0.071,206,False
+dengue,medicine delivery,3,0.08,206,False
+dengue,medicine substitute,3,-0.001,206,False
+dengue,medicine discount,3,-0.026,206,False
+dengue,online medicine,3,0.068,206,False
+dengue,jan aushadhi,3,-0.222,206,False
+dengue,medicine discount,4,-0.031,205,False
+dengue,online pharmacy,4,-0.074,205,False
+dengue,generic medicine,4,0.165,205,False
+dengue,medicine substitute,4,-0.026,205,False
+dengue,medicine delivery,4,0.064,205,False
+dengue,online medicine,4,0.046,205,False
+dengue,jan aushadhi,4,-0.207,205,False
+dengue,medicine substitute,5,-0.045,204,False
+dengue,generic medicine,5,0.108,204,False
+dengue,medicine discount,5,-0.032,204,False
+dengue,online medicine,5,0.031,204,False
+dengue,medicine delivery,5,0.056,204,False
+dengue,jan aushadhi,5,-0.189,204,False
+dengue,online pharmacy,5,-0.085,204,False
+dengue,online pharmacy,6,-0.094,203,False
+dengue,medicine delivery,6,0.066,203,False
+dengue,generic medicine,6,0.059,203,False
+dengue,medicine discount,6,-0.029,203,False
+dengue,online medicine,6,0.02,203,False
+dengue,medicine substitute,6,-0.055,203,False
+dengue,jan aushadhi,6,-0.159,203,False
+dengue,medicine discount,7,-0.015,202,False
+dengue,generic medicine,7,0.015,202,False
+dengue,jan aushadhi,7,-0.137,202,False
+dengue,medicine substitute,7,-0.067,202,False
+dengue,medicine delivery,7,0.088,202,False
+dengue,online medicine,7,0.015,202,False
+dengue,online pharmacy,7,-0.089,202,False
+dengue,medicine discount,8,-0.009,201,True
+dengue,jan aushadhi,8,-0.114,201,True
+dengue,online pharmacy,8,-0.085,201,False
+dengue,medicine substitute,8,-0.092,201,False
+dengue,generic medicine,8,-0.014,201,False
+dengue,medicine delivery,8,0.101,201,False
+dengue,online medicine,8,0.002,201,False
+loose motion,online pharmacy,0,-0.031,209,True
+loose motion,online medicine,0,-0.097,209,False
+loose motion,medicine discount,0,-0.104,209,True
+loose motion,jan aushadhi,0,0.161,209,True
+loose motion,generic medicine,0,-0.224,209,False
+loose motion,medicine substitute,0,0.036,209,False
+loose motion,medicine delivery,0,-0.125,209,False
+loose motion,jan aushadhi,1,0.156,208,False
+loose motion,medicine delivery,1,-0.176,208,False
+loose motion,online medicine,1,-0.092,208,False
+loose motion,online pharmacy,1,-0.057,208,False
+loose motion,generic medicine,1,-0.149,208,False
+loose motion,medicine discount,1,-0.155,208,False
+loose motion,medicine substitute,1,0.061,208,False
+loose motion,online medicine,2,-0.094,207,False
+loose motion,generic medicine,2,-0.101,207,False
+loose motion,online pharmacy,2,-0.057,207,False
+loose motion,medicine substitute,2,0.073,207,True
+loose motion,medicine delivery,2,-0.162,207,False
+loose motion,medicine discount,2,-0.169,207,False
+loose motion,jan aushadhi,2,0.139,207,False
+loose motion,online pharmacy,3,-0.064,206,False
+loose motion,online medicine,3,-0.081,206,False
+loose motion,jan aushadhi,3,0.146,206,False
+loose motion,medicine discount,3,-0.146,206,False
+loose motion,medicine substitute,3,0.062,206,False
+loose motion,medicine delivery,3,-0.133,206,False
+loose motion,generic medicine,3,-0.032,206,False
+loose motion,online pharmacy,4,-0.053,205,False
+loose motion,generic medicine,4,0.022,205,False
+loose motion,medicine discount,4,-0.159,205,False
+loose motion,medicine delivery,4,-0.119,205,False
+loose motion,jan aushadhi,4,0.108,205,False
+loose motion,online medicine,4,-0.075,205,False
+loose motion,medicine substitute,4,0.07,205,False
+loose motion,generic medicine,5,0.04,204,False
+loose motion,medicine substitute,5,0.063,204,False
+loose motion,online pharmacy,5,-0.064,204,False
+loose motion,medicine delivery,5,-0.079,204,False
+loose motion,medicine discount,5,-0.172,204,False
+loose motion,online medicine,5,-0.041,204,False
+loose motion,jan aushadhi,5,0.081,204,False
+loose motion,medicine discount,6,-0.17,203,False
+loose motion,online pharmacy,6,-0.105,203,False
+loose motion,online medicine,6,-0.03,203,False
+loose motion,generic medicine,6,0.1,203,False
+loose motion,medicine substitute,6,0.036,203,False
+loose motion,medicine delivery,6,-0.041,203,False
+loose motion,jan aushadhi,6,0.065,203,False
+loose motion,medicine substitute,7,0.029,202,False
+loose motion,medicine discount,7,-0.204,202,False
+loose motion,jan aushadhi,7,0.066,202,False
+loose motion,generic medicine,7,0.114,202,False
+loose motion,medicine delivery,7,-0.065,202,False
+loose motion,online medicine,7,-0.048,202,False
+loose motion,online pharmacy,7,-0.073,202,False
+loose motion,generic medicine,8,0.163,201,True
+loose motion,medicine discount,8,-0.172,201,False
+loose motion,medicine delivery,8,-0.023,201,True
+loose motion,jan aushadhi,8,0.076,201,False
+loose motion,medicine substitute,8,0.053,201,False
+loose motion,online pharmacy,8,-0.047,201,False
+loose motion,online medicine,8,-0.01,201,True
+malaria,jan aushadhi,0,0.088,209,True
+malaria,medicine delivery,0,0.188,209,True
+malaria,online pharmacy,0,0.009,209,True
+malaria,online medicine,0,0.135,209,True
+malaria,medicine discount,0,0.053,209,True
+malaria,medicine substitute,0,0.114,209,False
+malaria,generic medicine,0,0.338,209,True
+malaria,generic medicine,1,0.315,208,False
+malaria,online pharmacy,1,-0.052,208,False
+malaria,jan aushadhi,1,0.041,208,False
+malaria,medicine delivery,1,0.155,208,False
+malaria,medicine substitute,1,0.139,208,False
+malaria,medicine discount,1,0.026,208,False
+malaria,online medicine,1,0.113,208,False
+malaria,online pharmacy,2,-0.043,207,False
+malaria,generic medicine,2,0.278,207,False
+malaria,online medicine,2,0.086,207,False
+malaria,medicine substitute,2,0.144,207,False
+malaria,medicine discount,2,-0.022,207,False
+malaria,medicine delivery,2,0.118,207,False
+malaria,jan aushadhi,2,-0.039,207,False
+malaria,online medicine,3,0.038,206,False
+malaria,jan aushadhi,3,-0.101,206,False
+malaria,online pharmacy,3,-0.117,206,False
+malaria,medicine substitute,3,0.164,206,True
+malaria,medicine discount,3,0.036,206,False
+malaria,medicine delivery,3,0.088,206,False
+malaria,generic medicine,3,0.27,206,False
+malaria,medicine delivery,4,0.026,205,False
+malaria,medicine substitute,4,0.008,205,False
+malaria,online pharmacy,4,-0.183,205,False
+malaria,online medicine,4,-0.009,205,False
+malaria,medicine discount,4,-0.067,205,False
+malaria,jan aushadhi,4,-0.128,205,False
+malaria,generic medicine,4,0.194,205,False
+malaria,jan aushadhi,5,-0.115,204,False
+malaria,medicine delivery,5,-0.023,204,False
+malaria,medicine substitute,5,0.011,204,False
+malaria,online medicine,5,-0.04,204,False
+malaria,medicine discount,5,-0.089,204,False
+malaria,generic medicine,5,0.117,204,False
+malaria,online pharmacy,5,-0.175,204,False
+malaria,medicine discount,6,-0.025,203,False
+malaria,online medicine,6,-0.056,203,False
+malaria,online pharmacy,6,-0.272,203,False
+malaria,jan aushadhi,6,-0.115,203,False
+malaria,medicine delivery,6,0.025,203,False
+malaria,medicine substitute,6,-0.026,203,False
+malaria,generic medicine,6,0.129,203,False
+malaria,medicine substitute,7,-0.067,202,False
+malaria,online medicine,7,-0.103,202,False
+malaria,medicine delivery,7,-0.068,202,False
+malaria,jan aushadhi,7,-0.102,202,False
+malaria,generic medicine,7,0.052,202,False
+malaria,online pharmacy,7,-0.152,202,False
+malaria,medicine discount,7,-0.01,202,False
+malaria,online pharmacy,8,-0.107,201,False
+malaria,medicine delivery,8,-0.084,201,False
+malaria,jan aushadhi,8,-0.165,201,False
+malaria,online medicine,8,-0.086,201,False
+malaria,medicine substitute,8,-0.011,201,False
+malaria,medicine discount,8,-0.071,201,False
+malaria,generic medicine,8,-0.002,201,False
