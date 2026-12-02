@@ -4,7 +4,7 @@
 
 An end-to-end market-research project on public data. Google Trends and two medicine price lists are run through a reproducible Python + BigQuery SQL pipeline (raw → clean → marts), with automated data-quality checks at every layer. Every number below traces to a table in [`data/marts/`](data/marts).
 
-> **Status:** analysis complete and checked. **Dashboard (Tableau Public) and slide deck: in progress.**
+> **Status:** analysis complete and checked. **Slide deck:** [PDF](deck/epharmacy_market_study.pdf) · [PowerPoint](deck/epharmacy_market_study.pptx) · [number trace](deck/TRACE.md). **Dashboard (Tableau Public): in progress.**
 >
 > Independent study using public data only. Not affiliated with, or endorsed by, Truemeds or any company named here; brand names are used only to describe search and price data.
 
@@ -59,7 +59,8 @@ flowchart LR
   B -->|"build_marts.py<br/>sql/00–13"| C["BigQuery<br/>pharma_marts (15 tables)"]
   C -->|"export"| D["data/marts/*.csv"]
   D -->|"check_marts.py (10)<br/>check_prices.py (7)"| D
-  D --> E["Tableau Public + deck<br/>(in progress)"]
+  D -->|"deck/build_deck.py"| F["Slide deck<br/>+ TRACE.md"]
+  D --> E["Tableau Public<br/>(in progress)"]
 ```
 
 | Layer | Script | What it does |
@@ -115,6 +116,10 @@ python src\load_prices.py
 python src\build_marts.py
 python src\check_marts.py
 python src\check_prices.py
+
+:: 4. Deck (optional; needs pip install python-pptx, and PowerPoint for the PDF)
+python deck\build_deck.py
+powershell -ExecutionPolicy Bypass -File deck\export_pdf.ps1
 ```
 
 After step 3, `git status` shows no changed files under `data/`: the outputs match the committed ones exactly. (`data/clean/prices_branded.csv`, 20 MB, is rebuilt by `load_prices.py` and isn't committed.)
@@ -126,6 +131,7 @@ data/raw/trends/     Google Trends CSVs (+ exploration/ term tests)
 data/raw/prices/     Jan Aushadhi MRP list, Kaggle A-Z medicines
 data/clean/          long-format Trends tables, parsed price tables, spot-check
 data/marts/          15 analysis tables (what the dashboard and deck read)
+deck/                slide deck (pptx + PDF), build_deck.py, TRACE.md (every slide number → table)
 data/SOURCES.md      every search, link, setting and download date
 sql/                 00–13: one CREATE TABLE per mart
 src/                 loaders, mart builder, checks
