@@ -29,6 +29,6 @@ SELECT source_term, intent,
   SUM(IF(list_type = 'top', value, 0)) AS top_weight,
   ROUND(100 * SUM(IF(list_type = 'top', value, 0))
         / SUM(SUM(IF(list_type = 'top', value, 0))) OVER (PARTITION BY source_term), 1) AS top_weight_pct,
-  STRING_AGG(DISTINCT item, '; ' LIMIT 6) AS examples
+  STRING_AGG(DISTINCT item, '; ' ORDER BY item LIMIT 6) AS examples   -- ordered, so reruns match
 FROM `{project}.pharma_marts.mart_related_intent_items`
 GROUP BY 1, 2;

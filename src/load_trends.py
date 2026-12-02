@@ -175,7 +175,9 @@ def main() -> None:
     targets = {"raw": (raw_lines, f"{project}.pharma_raw.trends_file_lines")}
     targets |= {kind: (df, f"{project}.pharma_clean.trends_{kind}") for kind, df in clean.items()}
     for kind, (df, table_id) in targets.items():
-        config = bigquery.LoadJobConfig(schema=SCHEMAS[kind], write_disposition="WRITE_TRUNCATE")
+        # CSV, not the default Parquet: Windows Application Control can block pyarrow's Parquet DLL (E6)
+        config = bigquery.LoadJobConfig(schema=SCHEMAS[kind], write_disposition="WRITE_TRUNCATE",
+                                        source_format=bigquery.SourceFormat.CSV)
         client.load_table_from_dataframe(df, table_id, job_config=config).result()
         print(f"Loaded {len(df):>6} rows -> {table_id}")
 
